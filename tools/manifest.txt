@@ -1,0 +1,13 @@
+# Files synced into the SPSS working copy by tools/sync.py
+syntax/00_run_all.sps
+syntax/01_acquire.sps
+syntax/02_prepare.sps
+syntax/03_eda.sps
+syntax/04_discrimination_calibration.sps
+syntax/05_survival.sps
+syntax/06_logistic.sps
+syntax/07_divergence.sps
+syntax/08_agreement_nonparametric.sps
+tools/bootstrap.py
+tools/sync.py
+tools/manifest.txt

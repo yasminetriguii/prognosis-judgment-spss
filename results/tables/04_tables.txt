@@ -1,0 +1,515 @@
+# IBM SPSS Statistics 31 - OMS tab-delimited export of every pivot table in syntax/04_*.sps
+# Clean end-to-end run, 2026-12-17. SPSS "Notes" tables (run metadata) removed.
+
+
+Case Processing Summary
+died6m	Valid N (listwise)
+Positive(a)	3468
+Negative	4004
+Missing	0
+Total	7472
+Larger values of the test result variable(s) indicate stronger evidence for a positive actual state.
+a	The positive actual state is 1.
+
+Area Under the ROC Curve
+	Area	Std. Error(a)	Asymptotic Sig.(b)	Asymptotic 95% Confidence Interval
+Test Result Variable(s)				Lower Bound	Upper Bound
+risk_phys	.787	.005	.000	.776	.797
+risk_model	.785	.005	.000	.775	.796
+The test result variable(s): risk_phys, risk_model has at least one tie between the positive actual state group and the negative actual state group. Statistics may be biased.
+a	Under the nonparametric assumption
+b	Null hypothesis: true area = 0.5
+
+Paired-Sample Area Difference Under the ROC Curves
+	Asymptotic		AUC Difference	Std. Error Difference(a)	Asymptotic 95% Confidence Interval
+Test Result Pair(s)	z	Sig. (2-tail)(b)			Lower Bound	Upper Bound
+risk_phys - risk_model	.220	.826	.001	.102	-.010	.013
+a	Under the nonparametric assumption
+b	Null hypothesis: true area difference = 0
+
+Variables Created or Modified	p_both                                                          	Predicted probability
+
+Case Processing Summary
+Unweighted Cases(a)		N	Percent
+Selected Cases	Included in Analysis	7472	100.0
+	Missing Cases	0	.0
+	Total	7472	100.0
+Unselected Cases		0	.0
+Total		7472	100.0
+a	If weight is in effect, see classification table for the total number of cases.
+
+Dependent Variable Encoding
+Original Value	Internal Value
+0	0
+1	1
+
+Classification Table(a,b)
+			Predicted
+			died6m		Percentage Correct
+	Observed		0	1
+Step 0	died6m	0	4004	0	100.0
+		1	3468	0	.0
+	Overall Percentage				53.6
+a	Constant is included in the model.
+b	The cut value is .500
+
+Variables in the Equation
+		B	S.E.	Wald	df	Sig.	Exp(B)
+Step 0	Constant	-.144	.023	38.384	1	.000	.866
+
+Variables not in the Equation
+			Score	df	Sig.
+Step 0	Variables	lp_model	1641.765	1	.000
+		lp_phys	1727.146	1	.000
+	Overall Statistics		2216.346	2	.000
+
+Omnibus Tests of Model Coefficients
+		Chi-square	df	Sig.
+Step 1	Step	2686.874	2	.000
+	Block	2686.874	2	.000
+	Model	2686.874	2	.000
+
+Model Summary
+Step	-2 Log likelihood	Cox & Snell R Square	Nagelkerke R Square
+1	7633.034(a)	.302	.403
+a	Estimation terminated at iteration number 5 because parameter estimates changed by less than .001.
+
+Classification Table(a)
+			Predicted
+			died6m		Percentage Correct
+	Observed		0	1
+Step 1	died6m	0	3326	678	83.1
+		1	1163	2305	66.5
+	Overall Percentage				75.4
+a	The cut value is .500
+
+Variables in the Equation
+		B	S.E.	Wald	df	Sig.	Exp(B)	95% C.I.for EXP(B)
+								Lower	Upper
+Step 1(a)	lp_model	.668	.029	547.320	1	.000	1.951	1.845	2.063
+	lp_phys	.443	.018	582.627	1	.000	1.557	1.502	1.615
+	Constant	-.145	.029	25.997	1	.000	.865
+a	Variable(s) entered on step 1: lp_model, lp_phys.
+
+
+Case Processing Summary
+died6m	Valid N (listwise)
+Positive(a)	3468
+Negative	4004
+Missing	0
+Total	7472
+Larger values of the test result variable(s) indicate stronger evidence for a positive actual state.
+a	The positive actual state is 1.
+
+Area Under the ROC Curve
+	Area	Std. Error(a)	Asymptotic Sig.(b)	Asymptotic 95% Confidence Interval
+Test Result Variable(s)				Lower Bound	Upper Bound
+p_both	.826	.005	.000	.817	.836
+risk_model	.785	.005	.000	.775	.796
+a	Under the nonparametric assumption
+b	Null hypothesis: true area = 0.5
+
+Paired-Sample Area Difference Under the ROC Curves
+	Asymptotic		AUC Difference	Std. Error Difference(a)	Asymptotic 95% Confidence Interval
+Test Result Pair(s)	z	Sig. (2-tail)(b)			Lower Bound	Upper Bound
+p_both - risk_model	12.567	.000	.041	.100	.035	.048
+a	Under the nonparametric assumption
+b	Null hypothesis: true area difference = 0
+
+
+Case Processing Summary
+dzclass_n	died6m	Valid N (listwise)
+1.00	Positive(a)	1732
+	Negative	1825
+	Missing	0
+	Total	3557
+2.00	Positive(a)	752
+	Negative	1558
+	Missing	0
+	Total	2310
+3.00	Positive(a)	644
+	Negative	494
+	Missing	0
+	Total	1138
+4.00	Positive(a)	340
+	Negative	127
+	Missing	0
+	Total	467
+Larger values of the test result variable(s) indicate stronger evidence for a positive actual state.
+a	The positive actual state is 1.
+
+Area Under the ROC Curve
+		Area	Std. Error(a)	Asymptotic Sig.(b)	Asymptotic 95% Confidence Interval
+dzclass_n	Test Result Variable(s)				Lower Bound	Upper Bound
+1.00	risk_phys	.794	.007	.000	.779	.808
+	risk_model	.779	.008	.000	.764	.794
+2.00	risk_phys	.711	.011	.000	.689	.734
+	risk_model	.719	.012	.000	.697	.742
+3.00	risk_phys	.788	.013	.000	.762	.815
+	risk_model	.792	.013	.000	.767	.818
+4.00	risk_phys	.808	.022	.000	.765	.850
+	risk_model	.781	.023	.000	.735	.827
+a	Under the nonparametric assumption
+b	Null hypothesis: true area = 0.5
+
+Paired-Sample Area Difference Under the ROC Curves
+		Asymptotic		AUC Difference	Std. Error Difference(a)	Asymptotic 95% Confidence Interval
+dzclass_n	Test Result Pair(s)	z	Sig. (2-tail)(b)			Lower Bound	Upper Bound
+1.00	risk_phys - risk_model	1.721	.085	.015	.122	-.002	.031
+2.00	risk_phys - risk_model	-.586	.558	-.008	.151	-.035	.019
+3.00	risk_phys - risk_model	-.243	.808	-.004	.163	-.037	.029
+4.00	risk_phys - risk_model	.997	.319	.027	.212	-.026	.081
+a	Under the nonparametric assumption
+b	Null hypothesis: true area difference = 0
+
+
+Case Processing Summary
+	Cases
+	Included		Excluded		Total
+	N	Percent	N	Percent	N	Percent
+died6m  * dzclass_n	7472	100.0%	0	.0%	7472	100.0%
+risk_phys  * dzclass_n	7472	100.0%	0	.0%	7472	100.0%
+risk_model  * dzclass_n	7472	100.0%	0	.0%	7472	100.0%
+
+Report
+dzclass_n		died6m	risk_phys	risk_model
+1.00	Mean	.49	.5114	.4987
+	N	3557	3557	3557
+	Std. Deviation	.500	.31302	.25025
+2.00	Mean	.33	.3962	.3481
+	N	2310	2310	2310
+	Std. Deviation	.469	.25269	.19155
+3.00	Mean	.57	.5731	.5691
+	N	1138	1138	1138
+	Std. Deviation	.496	.28938	.22659
+4.00	Mean	.73	.7537	.6986
+	N	467	467	467
+	Std. Deviation	.445	.29132	.22757
+Total	Mean	.46	.5003	.4753
+	N	7472	7472	7472
+	Std. Deviation	.499	.30437	.24883
+
+
+Case Processing Summary
+Unweighted Cases(a)		N	Percent
+Selected Cases	Included in Analysis	7472	100.0
+	Missing Cases	0	.0
+	Total	7472	100.0
+Unselected Cases		0	.0
+Total		7472	100.0
+a	If weight is in effect, see classification table for the total number of cases.
+
+Dependent Variable Encoding
+Original Value	Internal Value
+0	0
+1	1
+
+Classification Table(a,b)
+			Predicted
+			died6m		Percentage Correct
+	Observed		0	1
+Step 0	died6m	0	4004	0	100.0
+		1	3468	0	.0
+	Overall Percentage				53.6
+a	Constant is included in the model.
+b	The cut value is .500
+
+Variables in the Equation
+		B	S.E.	Wald	df	Sig.	Exp(B)
+Step 0	Constant	-.144	.023	38.384	1	.000	.866
+
+Variables not in the Equation
+			Score	df	Sig.
+Step 0	Variables	lp_phys	1727.146	1	.000
+	Overall Statistics		1727.146	1	.000
+
+Omnibus Tests of Model Coefficients
+		Chi-square	df	Sig.
+Step 1	Step	1984.529	1	.000
+	Block	1984.529	1	.000
+	Model	1984.529	1	.000
+
+Model Summary
+Step	-2 Log likelihood	Cox & Snell R Square	Nagelkerke R Square
+1	8335.380(a)	.233	.312
+a	Estimation terminated at iteration number 4 because parameter estimates changed by less than .001.
+
+Hosmer and Lemeshow Test
+Step	Chi-square	df	Sig.
+1	36.076	7	.000
+
+Contingency Table for Hosmer and Lemeshow Test
+		died6m = 0		died6m = 1		Total
+		Observed	Expected	Observed	Expected
+Step 1	1	834	839.828	125	119.172	959
+	2	632	609.825	174	196.175	806
+	3	692	658.564	258	291.436	950
+	4	487	468.270	268	286.730	755
+	5	599	617.621	511	492.379	1110
+	6	356	380.062	466	441.938	822
+	7	206	241.121	486	450.879	692
+	8	128	141.204	537	523.796	665
+	9	70	47.505	643	665.495	713
+
+Classification Table(a)
+			Predicted
+			died6m		Percentage Correct
+	Observed		0	1
+Step 1	died6m	0	3272	732	81.7
+		1	1351	2117	61.0
+	Overall Percentage				72.1
+a	The cut value is .500
+
+Variables in the Equation
+		B	S.E.	Wald	df	Sig.	Exp(B)	95% C.I.for EXP(B)
+								Lower	Upper
+Step 1(a)	lp_phys	.624	.018	1266.052	1	.000	1.866	1.803	1.931
+	Constant	-.226	.027	72.587	1	.000	.797
+a	Variable(s) entered on step 1: lp_phys.
+
+
+Case Processing Summary
+Unweighted Cases(a)		N	Percent
+Selected Cases	Included in Analysis	7472	100.0
+	Missing Cases	0	.0
+	Total	7472	100.0
+Unselected Cases		0	.0
+Total		7472	100.0
+a	If weight is in effect, see classification table for the total number of cases.
+
+Dependent Variable Encoding
+Original Value	Internal Value
+0	0
+1	1
+
+Classification Table(a,b)
+			Predicted
+			died6m		Percentage Correct
+	Observed		0	1
+Step 0	died6m	0	4004	0	100.0
+		1	3468	0	.0
+	Overall Percentage				53.6
+a	Constant is included in the model.
+b	The cut value is .500
+
+Variables in the Equation
+		B	S.E.	Wald	df	Sig.	Exp(B)
+Step 0	Constant	-.144	.023	38.384	1	.000	.866
+
+Variables not in the Equation
+			Score	df	Sig.
+Step 0	Variables	lp_model	1641.765	1	.000
+	Overall Statistics		1641.765	1	.000
+
+Omnibus Tests of Model Coefficients
+		Chi-square	df	Sig.
+Step 1	Step	1964.029	1	.000
+	Block	1964.029	1	.000
+	Model	1964.029	1	.000
+
+Model Summary
+Step	-2 Log likelihood	Cox & Snell R Square	Nagelkerke R Square
+1	8355.880(a)	.231	.309
+a	Estimation terminated at iteration number 5 because parameter estimates changed by less than .001.
+
+Hosmer and Lemeshow Test
+Step	Chi-square	df	Sig.
+1	46.477	8	.000
+
+Contingency Table for Hosmer and Lemeshow Test
+		died6m = 0		died6m = 1		Total
+		Observed	Expected	Observed	Expected
+Step 1	1	655	629.198	85	110.802	740
+	2	596	581.410	148	162.590	744
+	3	571	542.745	173	201.255	744
+	4	499	507.407	248	239.593	747
+	5	454	467.442	296	282.558	750
+	6	421	417.437	328	331.563	749
+	7	318	358.194	431	390.806	749
+	8	252	281.948	497	467.052	749
+	9	168	174.461	579	572.539	747
+	10	70	43.757	683	709.243	753
+
+Classification Table(a)
+			Predicted
+			died6m		Percentage Correct
+	Observed		0	1
+Step 1	died6m	0	3279	725	81.9
+		1	1385	2083	60.1
+	Overall Percentage				71.8
+a	The cut value is .500
+
+Variables in the Equation
+		B	S.E.	Wald	df	Sig.	Exp(B)	95% C.I.for EXP(B)
+								Lower	Upper
+Step 1(a)	lp_model	.942	.027	1192.178	1	.000	2.564	2.431	2.705
+	Constant	-.070	.027	6.744	1	.009	.932
+a	Variable(s) entered on step 1: lp_model.
+
+
+Case Processing Summary
+	Cases
+	Included		Excluded		Total
+	N	Percent	N	Percent	N	Percent
+risk_phys  * dec_phys	7472	100.0%	0	.0%	7472	100.0%
+died6m  * dec_phys	7472	100.0%	0	.0%	7472	100.0%
+
+Report
+dec_phys		risk_phys	died6m
+1	Mean	.0641	.13
+	N	959	959
+2	Mean	.1896	.22
+	N	806	806
+3	Mean	.2496	.24
+	N	370	370
+4	Mean	.3070	.30
+	N	673	673
+5	Mean	.4034	.36
+	N	672	672
+6	Mean	.5000	.46
+	N	1100	1100
+7	Mean	.6453	.57
+	N	822	822
+8	Mean	.7839	.70
+	N	578	578
+9	Mean	.9058	.79
+	N	745	745
+10	Mean	.9983	.90
+	N	747	747
+Total	Mean	.5003	.46
+	N	7472	7472
+
+
+Case Processing Summary
+	Cases
+	Included		Excluded		Total
+	N	Percent	N	Percent	N	Percent
+risk_model  * dec_model	7472	100.0%	0	.0%	7472	100.0%
+died6m  * dec_model	7472	100.0%	0	.0%	7472	100.0%
+
+Report
+dec_model		risk_model	died6m
+1	Mean	.1458	.11
+	N	740	740
+2	Mean	.2183	.20
+	N	756	756
+3	Mean	.2741	.24
+	N	746	746
+4	Mean	.3278	.34
+	N	743	743
+5	Mean	.3880	.40
+	N	752	752
+6	Mean	.4586	.44
+	N	746	746
+7	Mean	.5426	.58
+	N	747	747
+8	Mean	.6491	.66
+	N	749	749
+9	Mean	.7927	.78
+	N	745	745
+10	Mean	.9559	.91
+	N	748	748
+Total	Mean	.4753	.46
+	N	7472	7472
+
+
+
+
+Case Processing Summary
+	Cases
+	Valid		Missing		Total
+	N	Percent	N	Percent	N	Percent
+disagree_cat * died6m	7472	100.0%	0	.0%	7472	100.0%
+
+disagree_cat * died6m Crosstabulation
+			died6m		Total
+			0	1
+disagree_cat	1.00	Count	813	1015	1828
+		% within disagree_cat	44.5%	55.5%	100.0%
+	2.00	Count	2397	1864	4261
+		% within disagree_cat	56.3%	43.7%	100.0%
+	3.00	Count	794	589	1383
+		% within disagree_cat	57.4%	42.6%	100.0%
+Total		Count	4004	3468	7472
+		% within disagree_cat	53.6%	46.4%	100.0%
+
+Chi-Square Tests
+	Value	df	Asymptotic Significance (2-sided)
+Pearson Chi-Square	81.349(a)	2	.000
+Likelihood Ratio	81.231	2	.000
+Linear-by-Linear Association	60.802	1	.000
+N of Valid Cases	7472
+a	0 cells (.0%) have expected count less than 5. The minimum expected count is 641.90.
+
+
+Case Processing Summary
+	Cases
+	Included		Excluded		Total
+	N	Percent	N	Percent	N	Percent
+died6m  * disagree_cat	7472	100.0%	0	.0%	7472	100.0%
+risk_phys  * disagree_cat	7472	100.0%	0	.0%	7472	100.0%
+risk_model  * disagree_cat	7472	100.0%	0	.0%	7472	100.0%
+
+Report
+disagree_cat		died6m	risk_phys	risk_model
+1.00	Mean	.56	.7677	.3908
+	N	1828	1828	1828
+2.00	Mean	.44	.4652	.4669
+	N	4261	4261	4261
+3.00	Mean	.43	.2552	.6130
+	N	1383	1383	1383
+Total	Mean	.46	.5003	.4753
+	N	7472	7472	7472
+
+
+Case Processing Summary
+	Cases
+	Included		Excluded		Total
+	N	Percent	N	Percent	N	Percent
+died6m  * dzclass_n * disagree_cat	7472	100.0%	0	.0%	7472	100.0%
+risk_phys  * dzclass_n * disagree_cat	7472	100.0%	0	.0%	7472	100.0%
+risk_model  * dzclass_n * disagree_cat	7472	100.0%	0	.0%	7472	100.0%
+
+Report
+dzclass_n	disagree_cat		died6m	risk_phys	risk_model
+1.00	1.00	Mean	.61	.8089	.4139
+		N	822	822	822
+	2.00	Mean	.46	.4819	.4883
+		N	1986	1986	1986
+	3.00	Mean	.42	.2633	.6194
+		N	749	749	749
+	Total	Mean	.49	.5114	.4987
+		N	3557	3557	3557
+2.00	1.00	Mean	.39	.6561	.2922
+		N	580	580	580
+	2.00	Mean	.29	.3326	.3326
+		N	1431	1431	1431
+	3.00	Mean	.35	.1964	.5303
+		N	299	299	299
+	Total	Mean	.33	.3962	.3481
+		N	2310	2310	2310
+3.00	1.00	Mean	.63	.7986	.4486
+		N	288	288	288
+	2.00	Mean	.57	.5898	.5883
+		N	598	598	598
+	3.00	Mean	.49	.2757	.6611
+		N	252	252	252
+	Total	Mean	.57	.5731	.5691
+		N	1138	1138	1138
+4.00	1.00	Mean	.79	.9267	.5470
+		N	138	138	138
+	2.00	Mean	.76	.7992	.7805
+		N	246	246	246
+	3.00	Mean	.52	.3311	.7076
+		N	83	83	83
+	Total	Mean	.73	.7537	.6986
+		N	467	467	467
+Total	1.00	Mean	.56	.7677	.3908
+		N	1828	1828	1828
+	2.00	Mean	.44	.4652	.4669
+		N	4261	4261	4261
+	3.00	Mean	.43	.2552	.6130
+		N	1383	1383	1383
+	Total	Mean	.46	.5003	.4753
+		N	7472	7472	7472
+

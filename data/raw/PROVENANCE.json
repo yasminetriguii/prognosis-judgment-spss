@@ -1,0 +1,14 @@
+{
+  "source": "UCI Machine Learning Repository, SUPPORT2 (id 880)",
+  "landing_page": "https://archive.ics.uci.edu/dataset/880/support2",
+  "api": "https://archive.ics.uci.edu/api/dataset?id=880",
+  "data_url": "https://archive.ics.uci.edu/static/public/880/data.csv",
+  "license": "CC BY 4.0",
+  "retrieved_utc": "2026-12-18T00:44:51+00:00",
+  "first_retrieval_utc": "2026-12-18T00:24:13+00:00",
+  "sha256": "9da794bbd5c3a6a816e677cc17535e58c122d9ef4cbefd404489330a9f9cd2de",
+  "bytes": 2599071,
+  "n_rows": 9105,
+  "n_columns": 48,
+  "note": "Written by syntax/01_acquire.sps inside IBM SPSS Statistics 31; two independent retrievals produced the same SHA-256."
+}

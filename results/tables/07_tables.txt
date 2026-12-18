@@ -1,0 +1,599 @@
+# IBM SPSS Statistics 31 - OMS tab-delimited export of every pivot table in syntax/07_*.sps
+# Clean end-to-end run, 2026-12-17. SPSS "Notes" tables (run metadata) removed.
+
+	Maximum Memory Required	20256 (19.781K) bytes
+Variables Created	pc1	Component score 1
+	pc2	Component score 2
+	pc3	Component score 3
+	pc4	Component score 4
+	pc5	Component score 5
+
+Descriptive Statistics
+	Mean	Std. Deviation	Analysis N
+meanbp	85.0167313613	27.68210463118	7471
+hrt	97.2102393580	31.33237273284	7471
+resp	23.3775933610	9.57204632427	7471
+temp	37.0962088703	1.25522636762	7471
+ln_wblc	2.2521	.85319	7471
+pafi_i	263.0916	102.57269	7471
+alb_i	3.1402	.76174	7471
+ln_bili	.0649	.93536	7471
+ln_crea	.3029	.65275	7471
+sod	137.6270914202	6.04621953308	7471
+ph_i	7.4113	.06926	7471
+ln_bun	2.5922	.87468	7471
+
+Correlation Matrix
+		meanbp	hrt	resp	temp	ln_wblc	pafi_i	alb_i	ln_bili	ln_crea	sod	ph_i	ln_bun
+Correlation	meanbp	1.000	.067	.062	.000	.017	.096	.083	-.092	-.105	.047	.092	-.058
+	hrt	.067	1.000	.212	.267	.007	-.201	-.174	.103	-.032	.027	.033	-.001
+	resp	.062	.212	1.000	.086	-.019	-.093	-.017	.004	-.051	.028	.029	-.025
+	temp	.000	.267	.086	1.000	.038	-.203	-.112	.051	-.050	.107	.073	-.027
+	ln_wblc	.017	.007	-.019	.038	1.000	-.130	-.017	-.031	.054	-.008	.014	.056
+	pafi_i	.096	-.201	-.093	-.203	-.130	1.000	.140	-.069	-.071	-.089	.073	-.097
+	alb_i	.083	-.174	-.017	-.112	-.017	.140	1.000	-.199	-.039	.002	.001	-.044
+	ln_bili	-.092	.103	.004	.051	-.031	-.069	-.199	1.000	.153	-.013	.045	.112
+	ln_crea	-.105	-.032	-.051	-.050	.054	-.071	-.039	.153	1.000	.050	-.148	.402
+	sod	.047	.027	.028	.107	-.008	-.089	.002	-.013	.050	1.000	-.022	.085
+	ph_i	.092	.033	.029	.073	.014	.073	.001	.045	-.148	-.022	1.000	-.054
+	ln_bun	-.058	-.001	-.025	-.027	.056	-.097	-.044	.112	.402	.085	-.054	1.000
+
+KMO and Bartlett's Test
+Kaiser-Meyer-Olkin Measure of Sampling Adequacy.		.598
+Bartlett's Test of Sphericity	Approx. Chi-Square	4820.531
+	df	66
+	Sig.	.000
+
+Communalities
+	Initial	Extraction
+meanbp	1.000	.550
+hrt	1.000	.520
+resp	1.000	.369
+temp	1.000	.425
+ln_wblc	1.000	.795
+pafi_i	1.000	.554
+alb_i	1.000	.456
+ln_bili	1.000	.586
+ln_crea	1.000	.646
+sod	1.000	.399
+ph_i	1.000	.660
+ln_bun	1.000	.650
+Extraction Method: Principal Component Analysis.
+
+Total Variance Explained
+	Initial Eigenvalues			Extraction Sums of Squared Loadings			Rotation Sums of Squared Loadings
+Component	Total	% of Variance	Cumulative %	Total	% of Variance	Cumulative %	Total	% of Variance	Cumulative %
+1	1.758	14.649	14.649	1.758	14.649	14.649	1.597	13.308	13.308
+2	1.581	13.175	27.824	1.581	13.175	27.824	1.477	12.311	25.620
+3	1.166	9.717	37.541	1.166	9.717	37.541	1.292	10.763	36.383
+4	1.070	8.918	46.459	1.070	8.918	46.459	1.154	9.617	45.999
+5	1.034	8.621	55.080	1.034	8.621	55.080	1.090	9.080	55.080
+6	.979	8.161	63.240
+7	.875	7.292	70.533
+8	.820	6.833	77.366
+9	.760	6.331	83.697
+10	.722	6.020	89.718
+11	.659	5.488	95.206
+12	.575	4.794	100.000
+Extraction Method: Principal Component Analysis.
+
+Component Matrix(a)
+	Component
+	1	2	3	4	5
+pafi_i	-.597	 	 	.392	 
+hrt	.529	.470	 	 	 
+alb_i	-.487	 	.455	 	 
+temp	.464	.438	 	 	 
+ln_crea	.384	-.659	 	 	 
+ln_bun	.405	-.566	 	.323	 
+resp	 	.390	 	 	-.310
+sod	 	 	.516	 	 
+ln_bili	.432	 	-.516	.327	 
+meanbp	 	.320	.385	.479	 
+ln_wblc	 	 	.320	-.366	.727
+ph_i	 	.348	 	.451	.545
+Extraction Method: Principal Component Analysis.
+a	5 components extracted.
+
+Rotated Component Matrix(a)
+	Component
+	1	2	3	4	5
+hrt	.683	 	 	 	 
+temp	.604	 	 	 	 
+resp	.536	 	 	 	 
+pafi_i	-.502	 	 	.356	-.394
+ln_bun	 	.800	 	 	 
+ln_crea	 	.775	 	 	 
+ln_bili	 	 	-.688	 	 
+alb_i	 	 	.622	 	 
+sod	.363	.346	.374	 	 
+ph_i	 	 	 	.758	 
+meanbp	 	 	.368	.622	 
+ln_wblc	 	 	 	 	.882
+Extraction Method: Principal Component Analysis. 
+ Rotation Method: Varimax with Kaiser Normalization.
+a	Rotation converged in 8 iterations.
+
+Component Transformation Matrix
+Component	1	2	3	4	5
+1	.683	.470	-.469	-.205	.222
+2	.626	-.692	.049	.357	-.026
+3	.285	.334	.856	.050	.269
+4	.045	.434	-.065	.733	-.517
+5	-.242	.015	-.202	.539	.781
+Extraction Method: Principal Component Analysis.  
+ Rotation Method: Varimax with Kaiser Normalization. 
+
+Variables Created or Modified	zr_div	Standardized Residual
+	cook_div	Cook's Distance
+	lev_div	Centered Leverage Value
+
+Descriptive Statistics
+	Mean	Std. Deviation	N
+div_prob	-.0250	.26959	7412
+pc1	-.0000993	.99857278	7412
+pc2	-.0015530	1.00037641	7412
+pc3	.0010238	.99995982	7412
+pc4	.0021013	.99969196	7412
+pc5	.0019122	.99570547	7412
+dz_copd	.3100	.46254	7412
+dz_cancer	.1523	.35936	7412
+dz_coma	.0629	.24275	7412
+scoma	11.4603345926	23.67364962278	7412
+age	62.6908339491	15.64155622766	7412
+female	.45	.497	7412
+race_black	.1519	.35896	7412
+race_other	.0502	.21835	7412
+inc_11_25	.1688	.37458	7412
+inc_25_50	.1167	.32109	7412
+inc_50plus	.0770	.26667	7412
+inc_unknown	.3053	.46057	7412
+dnr_before	.0278	.16439	7412
+dnr_after	.3268	.46906	7412
+num_co	1.8938208311	1.35950637706	7412
+adlsc	1.8746964249	2.05658511312	7412
+dementia	.0348084188	.18330664508	7412
+diabetes	.1981921209	.39866457935	7412
+ca_meta	.2006	.40049	7412
+
+Correlations
+		div_prob	pc1	pc2	pc3	pc4	pc5	dz_copd	dz_cancer	dz_coma	scoma	age	female	race_black	race_other	inc_11_25	inc_25_50	inc_50plus	inc_unknown	dnr_before	dnr_after	num_co	adlsc	dementia	diabetes	ca_meta
+N	div_prob	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	pc1	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	pc2	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	pc3	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	pc4	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	pc5	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	dz_copd	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	dz_cancer	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	dz_coma	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	scoma	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	age	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	female	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	race_black	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	race_other	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	inc_11_25	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	inc_25_50	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	inc_50plus	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	inc_unknown	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	dnr_before	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	dnr_after	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	num_co	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	adlsc	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	dementia	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	diabetes	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+	ca_meta	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412	7412
+
+Variables Entered/Removed(a)
+Model	Variables Entered	Variables Removed	Method
+1	scoma, pc4, pc5, pc3, pc2, pc1, dz_cancer, dz_copd, dz_coma(b)	.	Enter
+2	inc_11_25, dnr_before, race_other, female, race_black, dementia, diabetes, inc_50plus, inc_25_50, adlsc, dnr_after, age, inc_unknown, num_co, ca_meta(b)	.	Enter
+a	Dependent Variable: div_prob
+b	All requested variables entered.
+
+Model Summary(a)
+	R	R Square	Adjusted R Square	Std. Error of the Estimate	Change Statistics
+Model					R Square Change	F Change	df1	df2	Sig. F Change
+1	.161(b)	.026	.025	.26625	.026	21.805	9	7402	.000
+2	.269(c)	.072	.069	.26010	.046	24.604	15	7387	.000
+a	Dependent Variable: div_prob
+b	Predictors: (Constant), scoma, pc4, pc5, pc3, pc2, pc1, dz_cancer, dz_copd, dz_coma
+c	Predictors: (Constant), scoma, pc4, pc5, pc3, pc2, pc1, dz_cancer, dz_copd, dz_coma, inc_11_25, dnr_before, race_other, female, race_black, dementia, diabetes, inc_50plus, inc_25_50, adlsc, dnr_after, age, inc_unknown, num_co, ca_meta
+
+ANOVA(a)
+Model		Sum of Squares	df	Mean Square	F	Sig.
+1	Regression	13.912	9	1.546	21.805	.000(b)
+	Residual	524.727	7402	.071
+	Total	538.638	7411
+2	Regression	38.880	24	1.620	23.946	.000(c)
+	Residual	499.758	7387	.068
+	Total	538.638	7411
+a	Dependent Variable: div_prob
+b	Predictors: (Constant), scoma, pc4, pc5, pc3, pc2, pc1, dz_cancer, dz_copd, dz_coma
+c	Predictors: (Constant), scoma, pc4, pc5, pc3, pc2, pc1, dz_cancer, dz_copd, dz_coma, inc_11_25, dnr_before, race_other, female, race_black, dementia, diabetes, inc_50plus, inc_25_50, adlsc, dnr_after, age, inc_unknown, num_co, ca_meta
+
+Coefficients(a)
+		Unstandardized Coefficients		Standardized Coefficients	t	Sig.	95.0% Confidence Interval for B		Correlations			Collinearity Statistics
+Model		B	Std. Error	Beta			Lower Bound	Upper Bound	Zero-order	Partial	Part	Tolerance	VIF
+1	(Constant)	-.038	.005		-7.611	.000	-.048	-.028
+	pc1	.004	.003	.013	1.111	.266	-.003	.010	.018	.013	.013	.961	1.041
+	pc2	.013	.003	.048	4.151	.000	.007	.019	.052	.048	.048	.984	1.016
+	pc3	-.017	.003	-.063	-5.414	.000	-.023	-.011	-.067	-.063	-.062	.970	1.031
+	pc4	-.003	.003	-.012	-1.010	.313	-.009	.003	-.015	-.012	-.012	.995	1.005
+	pc5	-.004	.003	-.016	-1.390	.164	-.010	.002	-.017	-.016	-.016	.992	1.008
+	dz_copd	-.013	.007	-.022	-1.685	.092	-.027	.002	-.059	-.020	-.019	.795	1.257
+	dz_cancer	.040	.010	.054	4.216	.000	.022	.059	.034	.049	.048	.813	1.229
+	dz_coma	-.115	.015	-.103	-7.468	.000	-.145	-.085	-.029	-.086	-.086	.685	1.459
+	scoma	.002	.000	.141	9.889	.000	.001	.002	.087	.114	.113	.645	1.552
+2	(Constant)	-.109	.016		-6.964	.000	-.139	-.078
+	pc1	.007	.003	.027	2.381	.017	.001	.013	.018	.028	.027	.947	1.056
+	pc2	.012	.003	.045	3.970	.000	.006	.018	.052	.046	.044	.968	1.034
+	pc3	-.022	.003	-.083	-7.221	.000	-.029	-.016	-.067	-.084	-.081	.946	1.057
+	pc4	-.004	.003	-.016	-1.454	.146	-.010	.002	-.015	-.017	-.016	.987	1.013
+	pc5	-.006	.003	-.022	-1.935	.053	-.012	.000	-.017	-.023	-.022	.986	1.014
+	dz_copd	-.035	.008	-.061	-4.265	.000	-.052	-.019	-.059	-.050	-.048	.622	1.609
+	dz_cancer	.041	.016	.054	2.510	.012	.009	.072	.034	.029	.028	.270	3.703
+	dz_coma	-.115	.015	-.103	-7.561	.000	-.144	-.085	-.029	-.088	-.085	.675	1.482
+	scoma	.002	.000	.195	13.563	.000	.002	.003	.087	.156	.152	.610	1.639
+	age	.002	.000	.110	8.814	.000	.001	.002	.037	.102	.099	.813	1.231
+	female	.011	.006	.020	1.716	.086	-.002	.023	.004	.020	.019	.966	1.035
+	race_black	-.023	.009	-.030	-2.566	.010	-.040	-.005	-.033	-.030	-.029	.913	1.095
+	race_other	.003	.014	.002	.187	.851	-.025	.030	.004	.002	.002	.958	1.044
+	inc_11_25	.006	.009	.009	.687	.492	-.012	.024	.016	.008	.008	.768	1.302
+	inc_25_50	-.003	.011	-.004	-.306	.760	-.024	.018	.008	-.004	-.003	.782	1.279
+	inc_50plus	.020	.012	.020	1.612	.107	-.004	.045	.032	.019	.018	.825	1.212
+	inc_unknown	-.005	.008	-.009	-.654	.513	-.020	.010	-.008	-.008	-.007	.720	1.390
+	dnr_before	-.133	.019	-.081	-6.981	.000	-.170	-.096	-.048	-.081	-.078	.932	1.073
+	dnr_after	-.116	.007	-.201	-16.277	.000	-.130	-.102	-.129	-.186	-.182	.820	1.220
+	num_co	.003	.003	.016	1.156	.248	-.002	.009	-.031	.013	.013	.629	1.590
+	adlsc	-.005	.002	-.040	-3.325	.001	-.008	-.002	-.053	-.039	-.037	.858	1.166
+	dementia	-.024	.018	-.016	-1.371	.170	-.059	.010	-.022	-.016	-.015	.869	1.151
+	diabetes	-.009	.008	-.014	-1.104	.270	-.026	.007	-.010	-.013	-.012	.803	1.245
+	ca_meta	-.011	.015	-.017	-.790	.430	-.040	.017	.016	-.009	-.009	.270	3.705
+a	Dependent Variable: div_prob
+
+Excluded Variables(a)
+		Beta In	t	Sig.	Partial Correlation	Collinearity Statistics
+Model						Tolerance	VIF	Minimum Tolerance
+1	age	.054(b)	4.589	.000	.053	.952	1.051	.644
+	female	.008(b)	.695	.487	.008	.993	1.007	.644
+	race_black	-.036(b)	-3.141	.002	-.036	.993	1.008	.644
+	race_other	-.003(b)	-.240	.810	-.003	.996	1.004	.644
+	inc_11_25	.016(b)	1.420	.156	.017	.999	1.001	.644
+	inc_25_50	.002(b)	.177	.860	.002	.990	1.011	.644
+	inc_50plus	.027(b)	2.348	.019	.027	.990	1.011	.644
+	inc_unknown	-.013(b)	-1.129	.259	-.013	.993	1.007	.643
+	dnr_before	-.048(b)	-4.159	.000	-.048	.998	1.002	.644
+	dnr_after	-.174(b)	-14.630	.000	-.168	.909	1.100	.621
+	num_co	-.014(b)	-1.115	.265	-.013	.801	1.248	.644
+	adlsc	-.067(b)	-5.799	.000	-.067	.980	1.021	.635
+	dementia	-.021(b)	-1.798	.072	-.021	.987	1.014	.644
+	diabetes	-.002(b)	-.135	.892	-.002	.975	1.026	.644
+	ca_meta	-.055(b)	-2.528	.011	-.029	.277	3.605	.276
+a	Dependent Variable: div_prob
+b	Predictors in the Model: (Constant), scoma, pc4, pc5, pc3, pc2, pc1, dz_cancer, dz_copd, dz_coma
+
+Collinearity Diagnostics(a)
+		Eigenvalue	Condition Index	Variance Proportions
+Model	Dimension			(Constant)	pc1	pc2	pc3	pc4	pc5	dz_copd	dz_cancer	dz_coma	scoma	age	female	race_black	race_other	inc_11_25	inc_25_50	inc_50plus	inc_unknown	dnr_before	dnr_after	num_co	adlsc	dementia	diabetes	ca_meta
+1	1	2.048	1.000	.07	.00	.00	.00	.00	.00	.03	.02	.06	.07
+	2	1.410	1.205	.02	.07	.03	.02	.00	.02	.08	.08	.10	.06
+	3	1.089	1.371	.00	.03	.06	.29	.04	.01	.10	.18	.01	.00
+	4	1.003	1.429	.00	.00	.06	.01	.72	.19	.00	.00	.00	.00
+	5	.999	1.432	.00	.00	.57	.25	.09	.07	.00	.00	.00	.00
+	6	.996	1.434	.00	.31	.06	.02	.07	.52	.00	.00	.00	.00
+	7	.942	1.475	.01	.49	.01	.05	.06	.13	.07	.04	.03	.01
+	8	.900	1.509	.01	.05	.19	.30	.00	.05	.04	.23	.04	.00
+	9	.400	2.262	.01	.02	.02	.04	.01	.00	.06	.04	.75	.54
+	10	.212	3.108	.88	.03	.00	.01	.00	.00	.61	.41	.01	.32
+2	1	6.365	1.000	.00	.00	.00	.00	.00	.00	.00	.00	.00	.00	.00	.01	.00	.00	.00	.00	.00	.00	.00	.01	.00	.01	.00	.00	.00
+	2	1.862	1.849	.00	.01	.01	.01	.00	.00	.00	.04	.03	.03	.00	.00	.00	.00	.00	.00	.01	.00	.00	.00	.00	.00	.01	.00	.04
+	3	1.521	2.045	.00	.03	.00	.00	.00	.01	.07	.01	.10	.06	.00	.00	.00	.00	.00	.00	.00	.00	.00	.02	.01	.00	.00	.02	.01
+	4	1.152	2.350	.00	.00	.01	.13	.03	.02	.00	.00	.00	.00	.00	.00	.00	.10	.02	.03	.02	.01	.18	.01	.00	.01	.17	.00	.00
+	5	1.068	2.442	.00	.08	.03	.10	.23	.04	.00	.00	.03	.00	.00	.00	.05	.08	.05	.02	.00	.01	.02	.00	.00	.01	.02	.02	.00
+	6	1.034	2.480	.00	.01	.26	.00	.02	.08	.00	.00	.00	.00	.00	.00	.04	.02	.00	.00	.14	.05	.13	.00	.00	.00	.05	.00	.00
+	7	1.012	2.508	.00	.05	.19	.01	.02	.02	.00	.00	.01	.00	.00	.00	.00	.01	.00	.28	.14	.01	.00	.00	.00	.00	.00	.01	.00
+	8	1.003	2.518	.00	.17	.12	.00	.24	.15	.00	.00	.00	.00	.00	.00	.00	.00	.05	.00	.08	.01	.04	.00	.00	.00	.01	.01	.00
+	9	.989	2.537	.00	.08	.07	.14	.04	.35	.00	.00	.00	.00	.00	.00	.04	.02	.00	.05	.00	.02	.06	.00	.00	.00	.02	.00	.00
+	10	.976	2.554	.00	.00	.01	.04	.22	.00	.01	.00	.00	.00	.00	.00	.00	.00	.33	.06	.04	.02	.00	.01	.00	.00	.00	.00	.00
+	11	.969	2.563	.00	.23	.00	.16	.00	.23	.00	.00	.01	.00	.00	.00	.04	.17	.02	.03	.02	.00	.01	.00	.00	.00	.00	.00	.00
+	12	.952	2.585	.00	.19	.02	.21	.03	.05	.00	.00	.05	.01	.00	.00	.06	.18	.00	.02	.09	.00	.00	.00	.00	.00	.01	.00	.00
+	13	.949	2.590	.00	.00	.16	.06	.06	.00	.01	.00	.01	.00	.00	.00	.01	.09	.01	.07	.11	.10	.08	.00	.00	.00	.04	.00	.00
+	14	.890	2.675	.00	.03	.02	.00	.05	.00	.01	.00	.02	.00	.00	.01	.01	.01	.00	.01	.02	.00	.32	.03	.00	.02	.36	.00	.00
+	15	.789	2.840	.00	.00	.01	.00	.03	.00	.01	.00	.00	.00	.00	.01	.53	.24	.01	.00	.01	.04	.00	.03	.00	.00	.05	.00	.00
+	16	.721	2.971	.00	.01	.04	.01	.00	.03	.05	.00	.00	.00	.00	.01	.03	.00	.01	.01	.00	.00	.00	.00	.00	.00	.00	.66	.00
+	17	.568	3.348	.00	.04	.00	.04	.01	.00	.08	.01	.13	.00	.00	.23	.00	.00	.01	.00	.00	.05	.03	.22	.01	.05	.06	.00	.00
+	18	.529	3.468	.00	.00	.01	.03	.00	.00	.01	.00	.02	.00	.00	.55	.04	.02	.01	.00	.00	.01	.06	.25	.01	.02	.03	.00	.00
+	19	.432	3.839	.00	.02	.00	.02	.00	.00	.09	.01	.13	.09	.00	.06	.00	.00	.08	.06	.05	.09	.01	.22	.01	.24	.03	.00	.01
+	20	.407	3.955	.00	.01	.02	.01	.01	.00	.05	.01	.08	.00	.00	.00	.02	.00	.09	.06	.05	.16	.04	.07	.01	.51	.07	.01	.01
+	21	.340	4.325	.00	.00	.00	.00	.00	.00	.06	.01	.39	.77	.00	.01	.01	.00	.04	.03	.03	.04	.00	.02	.01	.09	.01	.00	.01
+	22	.189	5.804	.01	.00	.01	.00	.00	.00	.54	.02	.00	.01	.01	.01	.01	.00	.06	.05	.03	.08	.01	.04	.55	.04	.02	.22	.00
+	23	.139	6.777	.05	.00	.00	.00	.00	.00	.00	.06	.01	.00	.11	.07	.02	.00	.17	.15	.11	.24	.00	.02	.31	.01	.00	.02	.11
+	24	.120	7.275	.00	.00	.00	.00	.00	.00	.00	.82	.00	.00	.01	.02	.01	.00	.02	.02	.01	.02	.01	.03	.06	.00	.00	.01	.81
+	25	.023	16.653	.94	.01	.00	.01	.00	.00	.00	.00	.00	.01	.86	.01	.06	.03	.03	.05	.04	.02	.01	.01	.03	.00	.03	.01	.00
+a	Dependent Variable: div_prob
+
+Residuals Statistics(a)
+	Minimum	Maximum	Mean	Std. Deviation	N
+Predicted Value	-.3530	.2983	-.0250	.07243	7412
+Std. Predicted Value	-4.529	4.464	.000	1.000	7412
+Standard Error of Predicted Value	.009	.055	.015	.004	7412
+Adjusted Predicted Value	-.3676	.3008	-.0250	.07246	7412
+Residual	-.85826	1.08063	.00000	.25968	7412
+Std. Residual	-3.300	4.155	.000	.998	7412
+Stud. Residual	-3.305	4.160	.000	1.000	7412
+Deleted Residual	-.86091	1.08349	.00000	.26057	7412
+Stud. Deleted Residual	-3.307	4.165	.000	1.000	7412
+Mahal. Distance	7.134	324.821	23.997	13.316	7412
+Cook's Distance	.000	.005	.000	.000	7412
+Centered Leverage Value	.001	.044	.003	.002	7412
+a	Dependent Variable: div_prob
+
+
+Tests of Between-Subjects Effects
+Dependent Variable	div_prob
+Source	Type III Sum of Squares	df	Mean Square	F	Sig.	Partial Eta Squared
+Corrected Model	38.880(a)	24	1.620	23.946	.000	.072
+Intercept	3.281	1	3.281	48.495	.000	.007
+pc1	.384	1	.384	5.671	.017	.001
+pc2	1.067	1	1.067	15.765	.000	.002
+pc3	3.528	1	3.528	52.141	.000	.007
+pc4	.143	1	.143	2.114	.146	.000
+pc5	.253	1	.253	3.743	.053	.001
+dz_copd	1.231	1	1.231	18.191	.000	.002
+dz_cancer	.426	1	.426	6.302	.012	.001
+dz_coma	3.868	1	3.868	57.167	.000	.008
+scoma	12.445	1	12.445	183.952	.000	.024
+age	5.255	1	5.255	77.678	.000	.010
+female	.199	1	.199	2.946	.086	.000
+race_black	.445	1	.445	6.585	.010	.001
+race_other	.002	1	.002	.035	.851	.000
+inc_11_25	.032	1	.032	.472	.492	.000
+inc_25_50	.006	1	.006	.093	.760	.000
+inc_50plus	.176	1	.176	2.597	.107	.000
+inc_unknown	.029	1	.029	.428	.513	.000
+dnr_before	3.297	1	3.297	48.733	.000	.007
+dnr_after	17.924	1	17.924	264.937	.000	.035
+num_co	.090	1	.090	1.336	.248	.000
+adlsc	.748	1	.748	11.059	.001	.001
+dementia	.127	1	.127	1.880	.170	.000
+diabetes	.082	1	.082	1.219	.270	.000
+ca_meta	.042	1	.042	.624	.430	.000
+Error	499.758	7387	.068
+Total	543.274	7412
+Corrected Total	538.638	7411
+a	R Squared = .072 (Adjusted R Squared = .069)
+
+Parameter Estimates
+Dependent Variable	div_prob
+	B	Std. Error	t	Sig.	95% Confidence Interval		Partial Eta Squared
+Parameter					Lower Bound	Upper Bound
+Intercept	-.109	.016	-6.964	.000	-.139	-.078	.007
+pc1	.007	.003	2.381	.017	.001	.013	.001
+pc2	.012	.003	3.970	.000	.006	.018	.002
+pc3	-.022	.003	-7.221	.000	-.029	-.016	.007
+pc4	-.004	.003	-1.454	.146	-.010	.002	.000
+pc5	-.006	.003	-1.935	.053	-.012	7.82E-005	.001
+dz_copd	-.035	.008	-4.265	.000	-.052	-.019	.002
+dz_cancer	.041	.016	2.510	.012	.009	.072	.001
+dz_coma	-.115	.015	-7.561	.000	-.144	-.085	.008
+scoma	.002	.000	13.563	.000	.002	.003	.024
+age	.002	.000	8.814	.000	.001	.002	.010
+female	.011	.006	1.716	.086	-.002	.023	.000
+race_black	-.023	.009	-2.566	.010	-.040	-.005	.001
+race_other	.003	.014	.187	.851	-.025	.030	.000
+inc_11_25	.006	.009	.687	.492	-.012	.024	.000
+inc_25_50	-.003	.011	-.306	.760	-.024	.018	.000
+inc_50plus	.020	.012	1.612	.107	-.004	.045	.000
+inc_unknown	-.005	.008	-.654	.513	-.020	.010	.000
+dnr_before	-.133	.019	-6.981	.000	-.170	-.096	.007
+dnr_after	-.116	.007	-16.277	.000	-.130	-.102	.035
+num_co	.003	.003	1.156	.248	-.002	.009	.000
+adlsc	-.005	.002	-3.325	.001	-.008	-.002	.001
+dementia	-.024	.018	-1.371	.170	-.059	.010	.000
+diabetes	-.009	.008	-1.104	.270	-.026	.007	.000
+ca_meta	-.011	.015	-.790	.430	-.040	.017	.000
+
+Parameter Estimates with Robust Standard Errors
+Dependent Variable	div_prob
+	B	Robust Std. Error(a)	t	Sig.	95% Confidence Interval		Partial Eta Squared
+Parameter					Lower Bound	Upper Bound
+Intercept	-.109	.015	-7.191	.000	-.138	-.079	.007
+pc1	.007	.003	2.376	.018	.001	.014	.001
+pc2	.012	.003	3.926	.000	.006	.018	.002
+pc3	-.022	.003	-7.149	.000	-.029	-.016	.007
+pc4	-.004	.003	-1.449	.147	-.010	.002	.000
+pc5	-.006	.003	-1.941	.052	-.012	5.82E-005	.001
+dz_copd	-.035	.008	-4.384	.000	-.051	-.020	.003
+dz_cancer	.041	.017	2.419	.016	.008	.074	.001
+dz_coma	-.115	.016	-7.005	.000	-.147	-.082	.007
+scoma	.002	.000	13.136	.000	.002	.003	.023
+age	.002	.000	8.886	.000	.001	.002	.011
+female	.011	.006	1.712	.087	-.002	.023	.000
+race_black	-.023	.009	-2.594	.010	-.040	-.006	.001
+race_other	.003	.014	.187	.852	-.025	.030	.000
+inc_11_25	.006	.009	.683	.495	-.012	.024	.000
+inc_25_50	-.003	.010	-.311	.756	-.024	.017	.000
+inc_50plus	.020	.012	1.637	.102	-.004	.044	.000
+inc_unknown	-.005	.008	-.657	.511	-.020	.010	.000
+dnr_before	-.133	.019	-6.918	.000	-.171	-.095	.006
+dnr_after	-.116	.008	-15.389	.000	-.131	-.101	.031
+num_co	.003	.003	1.181	.238	-.002	.009	.000
+adlsc	-.005	.002	-3.337	.001	-.008	-.002	.002
+dementia	-.024	.018	-1.371	.170	-.059	.010	.000
+diabetes	-.009	.008	-1.104	.270	-.026	.007	.000
+ca_meta	-.011	.015	-.764	.445	-.041	.018	.000
+a	HC3 method
+
+
+Variables Entered/Removed(a)
+Model	Variables Entered	Variables Removed	Method
+1	scoma, pc4, pc5, pc3, pc2, pc1, dz_cancer, dz_copd, dz_coma(b)	.	Enter
+2	inc_11_25, dnr_before, race_other, female, race_black, dementia, diabetes, inc_50plus, inc_25_50, adlsc, dnr_after, age, inc_unknown, num_co, ca_meta(b)	.	Enter
+a	Dependent Variable: div_logit
+b	All requested variables entered.
+
+Model Summary
+	R	R Square	Adjusted R Square	Std. Error of the Estimate	Change Statistics
+Model					R Square Change	F Change	df1	df2	Sig. F Change
+1	.137(a)	.019	.018	1.81557	.019	15.771	9	7402	.000
+2	.274(b)	.075	.072	1.76479	.056	29.804	15	7387	.000
+a	Predictors: (Constant), scoma, pc4, pc5, pc3, pc2, pc1, dz_cancer, dz_copd, dz_coma
+b	Predictors: (Constant), scoma, pc4, pc5, pc3, pc2, pc1, dz_cancer, dz_copd, dz_coma, inc_11_25, dnr_before, race_other, female, race_black, dementia, diabetes, inc_50plus, inc_25_50, adlsc, dnr_after, age, inc_unknown, num_co, ca_meta
+
+ANOVA(a)
+Model		Sum of Squares	df	Mean Square	F	Sig.
+1	Regression	467.883	9	51.987	15.771	.000(b)
+	Residual	24399.042	7402	3.296
+	Total	24866.925	7411
+2	Regression	1860.233	24	77.510	24.887	.000(c)
+	Residual	23006.692	7387	3.114
+	Total	24866.925	7411
+a	Dependent Variable: div_logit
+b	Predictors: (Constant), scoma, pc4, pc5, pc3, pc2, pc1, dz_cancer, dz_copd, dz_coma
+c	Predictors: (Constant), scoma, pc4, pc5, pc3, pc2, pc1, dz_cancer, dz_copd, dz_coma, inc_11_25, dnr_before, race_other, female, race_black, dementia, diabetes, inc_50plus, inc_25_50, adlsc, dnr_after, age, inc_unknown, num_co, ca_meta
+
+Coefficients(a)
+		Unstandardized Coefficients		Standardized Coefficients	t	Sig.	95.0% Confidence Interval for B
+Model		B	Std. Error	Beta			Lower Bound	Upper Bound
+1	(Constant)	-.194	.034		-5.637	.000	-.261	-.126
+	pc1	-.007	.022	-.004	-.307	.759	-.049	.036
+	pc2	.088	.021	.048	4.161	.000	.047	.130
+	pc3	-.070	.021	-.038	-3.250	.001	-.112	-.028
+	pc4	-.005	.021	-.002	-.214	.830	-.046	.037
+	pc5	-.029	.021	-.016	-1.366	.172	-.071	.013
+	dz_copd	.021	.051	.005	.402	.688	-.080	.121
+	dz_cancer	.201	.065	.040	3.096	.002	.074	.329
+	dz_coma	-1.007	.105	-.133	-9.595	.000	-1.213	-.801
+	scoma	.008	.001	.098	6.808	.000	.005	.010
+2	(Constant)	-.278	.106		-2.623	.009	-.485	-.070
+	pc1	.013	.021	.007	.636	.525	-.028	.055
+	pc2	.088	.021	.048	4.219	.000	.047	.129
+	pc3	-.100	.021	-.055	-4.737	.000	-.141	-.059
+	pc4	-.022	.021	-.012	-1.058	.290	-.062	.019
+	pc5	-.038	.021	-.021	-1.844	.065	-.079	.002
+	dz_copd	-.119	.056	-.030	-2.111	.035	-.229	-.008
+	dz_cancer	.418	.110	.082	3.809	.000	.203	.633
+	dz_coma	-.992	.103	-.131	-9.648	.000	-1.193	-.790
+	scoma	.012	.001	.156	10.877	.000	.010	.014
+	age	.007	.001	.063	5.052	.000	.004	.010
+	female	.099	.042	.027	2.370	.018	.017	.182
+	race_black	-.142	.060	-.028	-2.376	.018	-.259	-.025
+	race_other	.119	.096	.014	1.237	.216	-.069	.307
+	inc_11_25	.030	.062	.006	.474	.635	-.093	.152
+	inc_25_50	-.055	.072	-.010	-.759	.448	-.196	.087
+	inc_50plus	.104	.085	.015	1.234	.217	-.062	.270
+	inc_unknown	-.059	.052	-.015	-1.131	.258	-.162	.044
+	dnr_before	-1.072	.129	-.096	-8.299	.000	-1.325	-.819
+	dnr_after	-.876	.048	-.224	-18.138	.000	-.970	-.781
+	num_co	.010	.019	.007	.505	.613	-.028	.047
+	adlsc	-.037	.011	-.041	-3.425	.001	-.058	-.016
+	dementia	-.100	.120	-.010	-.838	.402	-.336	.135
+	diabetes	-.031	.057	-.007	-.539	.590	-.143	.082
+	ca_meta	-.298	.099	-.065	-3.027	.002	-.491	-.105
+a	Dependent Variable: div_logit
+
+
+Variables Entered/Removed(a)
+Model	Variables Entered	Variables Removed	Method
+1	scoma, resp, m_wblc, ph_i, ln_wblc, alb_i, m_bun, sod, meanbp, ln_crea, temp, m_bili, dz_cancer, ln_bili, pafi_i, hrt, m_crea, dz_copd, m_ph, dz_coma, m_alb, ln_bun, m_pafi(b)	.	Enter
+2	inc_11_25, dnr_before, race_other, female, dementia, race_black, diabetes, inc_50plus, inc_25_50, adlsc, dnr_after, age, inc_unknown, num_co, ca_meta(b)	.	Enter
+a	Dependent Variable: div_prob
+b	All requested variables entered.
+
+Model Summary
+	R	R Square	Adjusted R Square	Std. Error of the Estimate	Change Statistics
+Model					R Square Change	F Change	df1	df2	Sig. F Change
+1	.177(a)	.031	.028	.26577	.031	10.344	23	7388	.000
+2	.279(b)	.078	.073	.25952	.047	24.999	15	7373	.000
+a	Predictors: (Constant), scoma, resp, m_wblc, ph_i, ln_wblc, alb_i, m_bun, sod, meanbp, ln_crea, temp, m_bili, dz_cancer, ln_bili, pafi_i, hrt, m_crea, dz_copd, m_ph, dz_coma, m_alb, ln_bun, m_pafi
+b	Predictors: (Constant), scoma, resp, m_wblc, ph_i, ln_wblc, alb_i, m_bun, sod, meanbp, ln_crea, temp, m_bili, dz_cancer, ln_bili, pafi_i, hrt, m_crea, dz_copd, m_ph, dz_coma, m_alb, ln_bun, m_pafi, inc_11_25, dnr_before, race_other, female, dementia, race_black, diabetes, inc_50plus, inc_25_50, adlsc, dnr_after, age, inc_unknown, num_co, ca_meta
+
+ANOVA(a)
+Model		Sum of Squares	df	Mean Square	F	Sig.
+1	Regression	16.805	23	.731	10.344	.000(b)
+	Residual	521.834	7388	.071
+	Total	538.638	7411
+2	Regression	42.060	38	1.107	16.434	.000(c)
+	Residual	496.578	7373	.067
+	Total	538.638	7411
+a	Dependent Variable: div_prob
+b	Predictors: (Constant), scoma, resp, m_wblc, ph_i, ln_wblc, alb_i, m_bun, sod, meanbp, ln_crea, temp, m_bili, dz_cancer, ln_bili, pafi_i, hrt, m_crea, dz_copd, m_ph, dz_coma, m_alb, ln_bun, m_pafi
+c	Predictors: (Constant), scoma, resp, m_wblc, ph_i, ln_wblc, alb_i, m_bun, sod, meanbp, ln_crea, temp, m_bili, dz_cancer, ln_bili, pafi_i, hrt, m_crea, dz_copd, m_ph, dz_coma, m_alb, ln_bun, m_pafi, inc_11_25, dnr_before, race_other, female, dementia, race_black, diabetes, inc_50plus, inc_25_50, adlsc, dnr_after, age, inc_unknown, num_co, ca_meta
+
+Coefficients(a)
+		Unstandardized Coefficients		Standardized Coefficients	t	Sig.	95.0% Confidence Interval for B
+Model		B	Std. Error	Beta			Lower Bound	Upper Bound
+1	(Constant)	.151	.358		.424	.672	-.549	.852
+	meanbp	.000	.000	-.015	-1.282	.200	.000	.000
+	hrt	.000	.000	.035	2.784	.005	.000	.001
+	resp	.000	.000	.007	.623	.533	.000	.001
+	temp	-.008	.003	-.037	-2.998	.003	-.013	-.003
+	ln_wblc	-.008	.004	-.026	-2.250	.024	-.016	-.001
+	pafi_i	-7.77E-005	.000	-.030	-2.270	.023	.000	.000
+	alb_i	-.008	.005	-.024	-1.840	.066	-.017	.001
+	ln_bili	.010	.003	.036	3.005	.003	.004	.017
+	ln_crea	.015	.006	.037	2.559	.011	.004	.027
+	sod	-.001	.001	-.022	-1.842	.066	-.002	.000
+	ph_i	.040	.046	.010	.864	.388	-.051	.130
+	ln_bun	-.004	.007	-.013	-.593	.553	-.017	.009
+	m_alb	-.005	.008	-.008	-.573	.566	-.021	.011
+	m_pafi	.013	.044	.021	.293	.769	-.073	.099
+	m_bili	.026	.008	.043	3.075	.002	.009	.042
+	m_crea	-.023	.040	-.007	-.581	.561	-.101	.055
+	m_bun	-.032	.011	-.059	-3.033	.002	-.053	-.011
+	m_wblc	-.012	.022	-.007	-.528	.597	-.055	.032
+	m_ph	-.013	.044	-.022	-.304	.761	-.100	.073
+	dz_copd	-.012	.008	-.021	-1.607	.108	-.027	.003
+	dz_cancer	.045	.010	.059	4.509	.000	.025	.064
+	dz_coma	-.114	.015	-.103	-7.395	.000	-.144	-.084
+	scoma	.002	.000	.145	10.079	.000	.001	.002
+2	(Constant)	.348	.350		.994	.320	-.338	1.035
+	meanbp	.000	.000	-.018	-1.572	.116	.000	.000
+	hrt	.000	.000	.049	3.975	.000	.000	.001
+	resp	.000	.000	.011	.980	.327	.000	.001
+	temp	-.009	.003	-.043	-3.526	.000	-.014	-.004
+	ln_wblc	-.010	.004	-.031	-2.677	.007	-.017	-.003
+	pafi_i	-7.92E-005	.000	-.030	-2.360	.018	.000	.000
+	alb_i	-.012	.004	-.034	-2.681	.007	-.021	-.003
+	ln_bili	.015	.003	.052	4.320	.000	.008	.022
+	ln_crea	.015	.006	.036	2.515	.012	.003	.026
+	sod	-.001	.001	-.025	-2.180	.029	-.002	.000
+	ph_i	.015	.045	.004	.336	.737	-.073	.104
+	ln_bun	-.007	.006	-.024	-1.152	.250	-.020	.005
+	m_alb	-.003	.008	-.005	-.357	.721	-.019	.013
+	m_pafi	.017	.043	.027	.396	.692	-.067	.101
+	m_bili	.020	.008	.034	2.488	.013	.004	.036
+	m_crea	-.018	.039	-.006	-.459	.646	-.094	.058
+	m_bun	-.035	.010	-.065	-3.374	.001	-.056	-.015
+	m_wblc	-.013	.022	-.007	-.590	.556	-.055	.030
+	m_ph	-.025	.043	-.040	-.577	.564	-.110	.060
+	dz_copd	-.035	.008	-.060	-4.197	.000	-.052	-.019
+	dz_cancer	.049	.016	.065	2.968	.003	.016	.081
+	dz_coma	-.112	.015	-.101	-7.397	.000	-.142	-.083
+	scoma	.002	.000	.198	13.722	.000	.002	.003
+	age	.002	.000	.108	8.604	.000	.001	.002
+	female	.011	.006	.019	1.708	.088	-.002	.023
+	race_black	-.023	.009	-.030	-2.563	.010	-.040	-.005
+	race_other	.002	.014	.002	.167	.867	-.025	.030
+	inc_11_25	.007	.009	.009	.737	.461	-.011	.025
+	inc_25_50	-.003	.011	-.004	-.293	.770	-.024	.018
+	inc_50plus	.021	.012	.020	1.645	.100	-.004	.045
+	inc_unknown	-.005	.008	-.008	-.611	.541	-.020	.010
+	dnr_before	-.134	.019	-.082	-7.038	.000	-.171	-.097
+	dnr_after	-.118	.007	-.205	-16.553	.000	-.132	-.104
+	num_co	.003	.003	.014	1.002	.317	-.003	.008
+	adlsc	-.005	.002	-.038	-3.141	.002	-.008	-.002
+	dementia	-.024	.018	-.016	-1.348	.178	-.058	.011
+	diabetes	-.008	.008	-.012	-.928	.353	-.024	.009
+	ca_meta	-.014	.015	-.020	-.931	.352	-.042	.015
+a	Dependent Variable: div_prob
+
+
+Descriptive Statistics
+	N	Minimum	Maximum	Mean	Std. Deviation
+cook_div	7412	.00000	.00504	.0001370	.00025126
+lev_div	7412	.00096	.04383	.0032380	.00179676
+zr_div	7412	-3.29969	4.15464	.0000000	.99837947
+Valid N (listwise)	7412
+

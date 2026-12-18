@@ -10,6 +10,12 @@
 OUTPUT NEW NAME=s06.
 TITLE 'Stage 06 - Logistic regression with interaction and diagnostics'.
 
+* Capture every pivot table of this stage as tab-delimited text.
+OMS /SELECT TABLES
+  /EXCEPTIF SUBTYPES=['Casewise List' 'Case Summaries' 'Coordinates of the Curve']
+  /DESTINATION FORMAT=TABTEXT OUTFILE='proj/results/tables/06_tables.txt'
+  /TAG='t06'.
+
 GET FILE='proj/data/processed/support2_analytic.sav'.
 DATASET NAME support2 WINDOW=FRONT.
 SELECT IF (cohort = 1).
@@ -77,6 +83,8 @@ LOGISTIC REGRESSION VARIABLES died6m
   /CONTRAST (dzclass_n)=Indicator(1)
   /PRINT=CI(95)
   /CRITERIA=PIN(0.05) POUT(0.10) ITERATE(20) CUT(0.5).
+
+OMSEND TAG='t06'.
 
 OUTPUT SAVE NAME=s06 OUTFILE='proj/results/spss_output/06_logistic.spv' LOCK=NO.
 OUTPUT EXPORT NAME=s06

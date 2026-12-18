@@ -14,6 +14,12 @@
 OUTPUT NEW NAME=s07.
 TITLE 'Stage 07 - Sources of physician-model divergence'.
 
+* Capture every pivot table of this stage as tab-delimited text.
+OMS /SELECT TABLES
+  /EXCEPTIF SUBTYPES=['Casewise List' 'Case Summaries' 'Coordinates of the Curve']
+  /DESTINATION FORMAT=TABTEXT OUTFILE='proj/results/tables/07_tables.txt'
+  /TAG='t07'.
+
 GET FILE='proj/data/processed/support2_analytic.sav'.
 DATASET NAME support2 WINDOW=FRONT.
 SELECT IF (cohort = 1).
@@ -93,6 +99,8 @@ REGRESSION
      dnr_before dnr_after num_co adlsc dementia diabetes ca_meta.
 
 DESCRIPTIVES VARIABLES=cook_div lev_div zr_div /STATISTICS=MEAN STDDEV MIN MAX.
+
+OMSEND TAG='t07'.
 
 OUTPUT SAVE NAME=s07 OUTFILE='proj/results/spss_output/07_divergence.spv' LOCK=NO.
 OUTPUT EXPORT NAME=s07

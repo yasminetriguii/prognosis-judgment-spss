@@ -9,6 +9,12 @@
 OUTPUT NEW NAME=s08.
 TITLE 'Stage 08 - Agreement and nonparametric comparisons'.
 
+* Capture every pivot table of this stage as tab-delimited text.
+OMS /SELECT TABLES
+  /EXCEPTIF SUBTYPES=['Casewise List' 'Case Summaries' 'Coordinates of the Curve']
+  /DESTINATION FORMAT=TABTEXT OUTFILE='proj/results/tables/08_tables.txt'
+  /TAG='t08'.
+
 GET FILE='proj/data/processed/support2_analytic.sav'.
 DATASET NAME support2 WINDOW=FRONT.
 SELECT IF (cohort = 1).
@@ -88,6 +94,8 @@ NPTESTS
 
 MEANS TABLES=div_prob BY dzclass_n race_bw income_n dnr_n
   /CELLS=MEAN MEDIAN COUNT STDDEV.
+
+OMSEND TAG='t08'.
 
 OUTPUT SAVE NAME=s08 OUTFILE='proj/results/spss_output/08_agreement_nonparametric.spv' LOCK=NO.
 OUTPUT EXPORT NAME=s08

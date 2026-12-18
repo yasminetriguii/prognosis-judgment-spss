@@ -10,6 +10,12 @@
 OUTPUT NEW NAME=s03.
 TITLE 'Stage 03 - Exploratory data analysis'.
 
+* Capture every pivot table of this stage as tab-delimited text.
+OMS /SELECT TABLES
+  /EXCEPTIF SUBTYPES=['Casewise List' 'Case Summaries' 'Coordinates of the Curve']
+  /DESTINATION FORMAT=TABTEXT OUTFILE='proj/results/tables/03_tables.txt'
+  /TAG='t03'.
+
 GET FILE='proj/data/processed/support2_analytic.sav'.
 DATASET NAME support2 WINDOW=FRONT.
 
@@ -62,6 +68,8 @@ MEANS TABLES=died6m risk_phys risk_model BY phys_band
 
 FILTER OFF.
 USE ALL.
+
+OMSEND TAG='t03'.
 
 OUTPUT SAVE NAME=s03 OUTFILE='proj/results/spss_output/03_eda.spv' LOCK=NO.
 OUTPUT EXPORT NAME=s03

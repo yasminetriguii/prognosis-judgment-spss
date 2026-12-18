@@ -14,6 +14,12 @@
 OUTPUT NEW NAME=s05.
 TITLE 'Stage 05 - Survival analysis'.
 
+* Capture every pivot table of this stage as tab-delimited text.
+OMS /SELECT TABLES
+  /EXCEPTIF SUBTYPES=['Casewise List' 'Case Summaries' 'Coordinates of the Curve']
+  /DESTINATION FORMAT=TABTEXT OUTFILE='proj/results/tables/05_tables.txt'
+  /TAG='t05'.
+
 GET FILE='proj/data/processed/support2_analytic.sav'.
 DATASET NAME support2 WINDOW=FRONT.
 SELECT IF (cohort = 1).
@@ -137,6 +143,8 @@ GRAPH /SCATTERPLOT(BIVAR)=time6 WITH PR5_1
 TEMPORARY.
 SELECT IF (event6 = 1).
 NONPAR CORR /VARIABLES=time6 PR5_1 PR6_1 /PRINT=SPEARMAN TWOTAIL NOSIG.
+
+OMSEND TAG='t05'.
 
 OUTPUT SAVE NAME=s05 OUTFILE='proj/results/spss_output/05_survival.spv' LOCK=NO.
 OUTPUT EXPORT NAME=s05

@@ -11,6 +11,12 @@
 OUTPUT NEW NAME=s04.
 TITLE 'Stage 04 - Discrimination and calibration'.
 
+* Capture every pivot table of this stage as tab-delimited text.
+OMS /SELECT TABLES
+  /EXCEPTIF SUBTYPES=['Casewise List' 'Case Summaries' 'Coordinates of the Curve']
+  /DESTINATION FORMAT=TABTEXT OUTFILE='proj/results/tables/04_tables.txt'
+  /TAG='t04'.
+
 GET FILE='proj/data/processed/support2_analytic.sav'.
 DATASET NAME support2 WINDOW=FRONT.
 SELECT IF (cohort = 1).
@@ -111,6 +117,8 @@ SAVE TRANSLATE OUTFILE='proj/results/figure_data/disagreement_outcomes.csv'
   /TYPE=CSV /ENCODING='UTF8' /FIELDNAMES /REPLACE.
 DATASET ACTIVATE support2.
 DATASET CLOSE dis.
+
+OMSEND TAG='t04'.
 
 OUTPUT SAVE NAME=s04 OUTFILE='proj/results/spss_output/04_discrimination_calibration.spv' LOCK=NO.
 OUTPUT EXPORT NAME=s04

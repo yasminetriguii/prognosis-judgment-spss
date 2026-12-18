@@ -9,5 +9,6 @@ syntax/06_logistic.sps
 syntax/07_divergence.sps
 syntax/08_agreement_nonparametric.sps
 tools/bootstrap.py
+tools/clip.py
 tools/sync.py
 tools/manifest.txt

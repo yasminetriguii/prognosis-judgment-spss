@@ -1,0 +1,73 @@
+{
+  "_source": "Transcribed from IBM SPSS Statistics 31 OMS table exports (clean end-to-end run, 2026-12-17). Cohort n = 7472 unless noted.",
+  "cohort": {"n": 7472, "deaths_180d": 3468, "mortality_180d": 0.464, "age_mean": 62.67, "age_sd": 15.65, "female_pct": 44.6,
+             "by_class": {"ARF/MOSF": {"n": 3557, "mort": 0.487}, "COPD/CHF/Cirrhosis": {"n": 2310, "mort": 0.326},
+                          "Cancer": {"n": 1138, "mort": 0.566}, "Coma": {"n": 467, "mort": 0.728}}},
+  "selection_check": {"excluded_n": 1633, "mort_excluded": 0.488, "mort_included": 0.464, "chi2": 3.081, "p": 0.079,
+                      "dzclass_cramers_v": 0.053, "surv6m_diff": -0.025, "surv6m_ci": [-0.040, -0.011]},
+  "discrimination": {
+    "auc_physician": {"est": 0.787, "ci": [0.776, 0.797]},
+    "auc_model": {"est": 0.785, "ci": [0.775, 0.796]},
+    "auc_diff_phys_minus_model": {"est": 0.001, "ci": [-0.010, 0.013], "z": 0.220, "p": 0.826},
+    "auc_combined": {"est": 0.826, "ci": [0.817, 0.836]},
+    "auc_combined_minus_model": {"est": 0.041, "ci": [0.035, 0.048], "z": 12.567, "p": "<.001"},
+    "by_class": {"ARF/MOSF": [0.794, 0.779, 0.085], "COPD/CHF/Cirrhosis": [0.711, 0.719, 0.558],
+                 "Cancer": [0.788, 0.792, 0.808], "Coma": [0.808, 0.781, 0.319]}
+  },
+  "calibration": {
+    "mean_risk_physician": 0.5003, "mean_risk_model": 0.4753, "observed": 0.464,
+    "slope_physician": {"est": 0.624, "se": 0.018}, "slope_model": {"est": 0.942, "se": 0.027},
+    "hl_physician": {"chi2": 36.076, "df": 7}, "hl_model": {"chi2": 46.477, "df": 8}
+  },
+  "combined_logistic": {"or_model": [1.951, 1.845, 2.063], "or_physician": [1.557, 1.502, 1.615], "nagelkerke": 0.403},
+  "cox_180d": {
+    "events": 3468,
+    "model_only_m2ll": 57527.808, "physician_only_m2ll": 57367.507, "both_m2ll": 56545.785,
+    "lr_add_physician": 982.023, "lr_add_model": 821.722,
+    "hr_model": [1.427, 1.395, 1.460], "hr_physician": [1.340, 1.316, 1.364],
+    "interaction_lr": {"chi2": 3.985, "df": 3, "p": 0.263},
+    "ph_test_physician_x_lnt": {"hr": 0.930, "ci": [0.916, 0.944], "p": "<.001"},
+    "ph_test_model_x_lnt": {"hr": 0.923, "ci": [0.905, 0.940], "p": "<.001"},
+    "stratified_hr_model_physician": {"ARF/MOSF": [1.411, 1.326], "COPD/CHF/Cirrhosis": [1.516, 1.330], "Cancer": [1.510, 1.389], "Coma": [1.331, 1.314]}
+  },
+  "logistic": {"block_add_physician_chi2": 709.128, "interaction_chi2": 3.122, "interaction_p": 0.373,
+               "box_tidwell_age_p": 0.934, "max_vif": 1.521, "influential_flagged": 322,
+               "refit_without_influential_or_model": 2.246, "refit_without_influential_or_physician": 1.688},
+  "disagreement": {
+    "physician_more_pessimistic": {"n": 1828, "observed": 0.555, "physician": 0.768, "model": 0.391},
+    "within_20_points": {"n": 4261, "observed": 0.437, "physician": 0.465, "model": 0.467},
+    "physician_more_optimistic": {"n": 1383, "observed": 0.426, "physician": 0.255, "model": 0.613}
+  },
+  "pca": {"kmo": 0.598, "bartlett_chi2": 4820.531, "components": 5, "variance_pct": 55.08,
+          "labels": ["Systemic stress (HR, temp, resp, PaO2/FiO2-)", "Renal (BUN, creatinine)", "Hepatic/synthetic (albumin+, bilirubin-)", "Acid-base/haemodynamic (pH, MAP)", "Leukocyte count"]},
+  "divergence_regression": {
+    "n": 7412, "r2_block1": 0.026, "r2_block2": 0.072, "r2_change": 0.046, "f_change": 24.604, "df": [15, 7387],
+    "hc3": {
+      "Age (per 10 years)": [0.020, 0.010, 0.020, "<.001"],
+      "Female": [0.011, -0.002, 0.023, 0.087],
+      "Black (vs white)": [-0.023, -0.040, -0.006, 0.010],
+      "Other race (vs white)": [0.003, -0.025, 0.030, 0.852],
+      "Income $11-25k (vs <$11k)": [0.006, -0.012, 0.024, 0.495],
+      "Income $25-50k": [-0.003, -0.024, 0.017, 0.756],
+      "Income >$50k": [0.020, -0.004, 0.044, 0.102],
+      "Income not recorded": [-0.005, -0.020, 0.010, 0.511],
+      "DNR before study entry": [-0.133, -0.171, -0.095, "<.001"],
+      "DNR after study entry": [-0.116, -0.131, -0.101, "<.001"],
+      "Comorbidities (per 1)": [0.003, -0.002, 0.009, 0.238],
+      "ADL impairment (per 1)": [-0.005, -0.008, -0.002, 0.001],
+      "Dementia": [-0.024, -0.059, 0.010, 0.170],
+      "Diabetes": [-0.009, -0.026, 0.007, 0.270],
+      "Metastatic cancer": [-0.011, -0.041, 0.018, 0.445]
+    },
+    "_note": "Age coefficient rescaled from SPSS per-year estimate (.002, CI .001-.002) to per 10 years; CI rounded."
+  },
+  "agreement": {"icc_absolute": [0.528, 0.511, 0.545], "icc_consistency": [0.530, 0.514, 0.546],
+                "ba_bias": -0.025, "ba_sd": 0.2694, "ba_loa": [-0.553, 0.503],
+                "proportional_bias_slope": [0.260, 0.235, 0.284], "proportional_bias_r2": 0.055},
+  "nonparametric": {"wilcoxon_z": -7.148, "wilcoxon_r": 0.083,
+                    "by_class_z_p": {"ARF/MOSF": [-1.442, 0.149], "COPD/CHF/Cirrhosis": [-8.533, "<.001"], "Cancer": [-1.000, 0.317], "Coma": [-4.656, "<.001"]},
+                    "kw_dzclass": [40.759, 3, "<.001"], "mw_race": {"z": -2.958, "p": 0.003},
+                    "kw_income": [14.358, 3, 0.002], "jt_income_std": 3.377, "kw_dnr": [184.496, 2, "<.001"]},
+  "survival_descriptive": {"logrank_phys_band": 2676.823, "median_days_band1": 20, "median_days_band2": 177,
+                           "logrank_disagreement": 112.403, "median_days_pessimistic": 113}
+}

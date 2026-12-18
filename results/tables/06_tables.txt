@@ -1,0 +1,699 @@
+# IBM SPSS Statistics 31 - OMS tab-delimited export of every pivot table in syntax/06_*.sps
+# Clean end-to-end run, 2026-12-17. SPSS "Notes" tables (run metadata) removed.
+
+Variables Created or Modified	pr_full                                                         	Predicted probability
+	cook_full                                                       	Analog of Cook's influence statistics
+	lev_full                                                        	Leverage value
+	zr_full                                                         	Normalized residual
+	dev_full                                                        	Deviance value
+
+Case Processing Summary
+Unweighted Cases(a)		N	Percent
+Selected Cases	Included in Analysis	7472	100.0
+	Missing Cases	0	.0
+	Total	7472	100.0
+Unselected Cases		0	.0
+Total		7472	100.0
+a	If weight is in effect, see classification table for the total number of cases.
+
+Dependent Variable Encoding
+Original Value	Internal Value
+0	0
+1	1
+
+Categorical Variables Codings
+		Frequency	Parameter coding
+			(1)	(2)	(3)
+dzclass_n	1.00	3557	.000	.000	.000
+	2.00	2310	1.000	.000	.000
+	3.00	1138	.000	1.000	.000
+	4.00	467	.000	.000	1.000
+
+Classification Table(a,b)
+			Predicted
+			died6m		Percentage Correct
+	Observed		0	1
+Step 0	died6m	0	4004	0	100.0
+		1	3468	0	.0
+	Overall Percentage				53.6
+a	Constant is included in the model.
+b	The cut value is .500
+
+Variables in the Equation
+		B	S.E.	Wald	df	Sig.	Exp(B)
+Step 0	Constant	-.144	.023	38.384	1	.000	.866
+
+Variables not in the Equation
+			Score	df	Sig.
+Step 0	Variables	age	99.680	1	.000
+		dzclass_n	364.004	3	.000
+		dzclass_n(1)	258.229	1	.000
+		dzclass_n(2)	55.906	1	.000
+		dzclass_n(3)	139.504	1	.000
+		lp_model	1641.765	1	.000
+	Overall Statistics		1676.123	5	.000
+
+Omnibus Tests of Model Coefficients
+		Chi-square	df	Sig.
+Step 1	Step	1981.981	5	.000
+	Block	1981.981	5	.000
+	Model	1981.981	5	.000
+
+Model Summary
+Step	-2 Log likelihood	Cox & Snell R Square	Nagelkerke R Square
+1	8337.928(a)	.233	.311
+a	Estimation terminated at iteration number 5 because parameter estimates changed by less than .001.
+
+Hosmer and Lemeshow Test
+Step	Chi-square	df	Sig.
+1	32.376	8	.000
+
+Contingency Table for Hosmer and Lemeshow Test
+		died6m = 0		died6m = 1		Total
+		Observed	Expected	Observed	Expected
+Step 1	1	665	639.935	82	107.065	747
+	2	600	585.988	147	161.012	747
+	3	554	546.132	193	200.868	747
+	4	503	506.321	244	240.679	747
+	5	459	463.287	288	283.713	747
+	6	408	413.432	339	333.568	747
+	7	325	353.354	422	393.646	747
+	8	260	277.172	487	469.828	747
+	9	159	173.193	588	573.807	747
+	10	71	45.185	678	703.815	749
+
+Classification Table(a)
+			Predicted
+			died6m		Percentage Correct
+	Observed		0	1
+Step 1	died6m	0	3255	749	81.3
+		1	1364	2104	60.7
+	Overall Percentage				71.7
+a	The cut value is .500
+
+Variables in the Equation
+		B	S.E.	Wald	df	Sig.	Exp(B)	95% C.I.for EXP(B)
+								Lower	Upper
+Step 1(a)	age	.005	.002	6.493	1	.011	1.005	1.001	1.008
+	dzclass_n			14.095	3	.003
+	dzclass_n(1)	-.136	.064	4.453	1	.035	.873	.769	.990
+	dzclass_n(2)	.071	.077	.849	1	.357	1.073	.923	1.248
+	dzclass_n(3)	.313	.124	6.369	1	.012	1.368	1.073	1.745
+	lp_model	.894	.029	936.380	1	.000	2.446	2.309	2.590
+	Constant	-.356	.118	9.101	1	.003	.700
+a	Variable(s) entered on step 1: age, dzclass_n, lp_model.
+
+Omnibus Tests of Model Coefficients
+		Chi-square	df	Sig.
+Step 1	Step	709.128	1	.000
+	Block	709.128	1	.000
+	Model	2691.109	6	.000
+
+Model Summary
+Step	-2 Log likelihood	Cox & Snell R Square	Nagelkerke R Square
+1	7628.800(a)	.302	.404
+a	Estimation terminated at iteration number 5 because parameter estimates changed by less than .001.
+
+Hosmer and Lemeshow Test
+Step	Chi-square	df	Sig.
+1	35.061	8	.000
+
+Contingency Table for Hosmer and Lemeshow Test
+		died6m = 0		died6m = 1		Total
+		Observed	Expected	Observed	Expected
+Step 1	1	686	681.899	61	65.101	747
+	2	635	622.373	112	124.627	747
+	3	587	576.328	160	170.672	747
+	4	546	530.433	201	216.567	747
+	5	461	475.678	286	271.322	747
+	6	406	409.321	341	337.679	747
+	7	304	329.674	443	417.326	747
+	8	206	229.334	541	517.666	747
+	9	117	118.559	630	628.441	747
+	10	56	30.402	693	718.598	749
+
+Classification Table(a)
+			Predicted
+			died6m		Percentage Correct
+	Observed		0	1
+Step 1	died6m	0	3321	683	82.9
+		1	1160	2308	66.6
+	Overall Percentage				75.3
+a	The cut value is .500
+
+Variables in the Equation
+		B	S.E.	Wald	df	Sig.	Exp(B)	95% C.I.for EXP(B)
+								Lower	Upper
+Step 1(a)	age	.003	.002	2.937	1	.087	1.003	1.000	1.007
+	dzclass_n			1.630	3	.653
+	dzclass_n(1)	-.030	.068	.192	1	.661	.971	.850	1.109
+	dzclass_n(2)	.068	.081	.712	1	.399	1.071	.913	1.255
+	dzclass_n(3)	-.077	.135	.324	1	.569	.926	.711	1.207
+	lp_model	.656	.030	467.304	1	.000	1.927	1.816	2.045
+	lp_phys	.443	.019	573.129	1	.000	1.557	1.502	1.615
+	Constant	-.353	.125	7.937	1	.005	.703
+a	Variable(s) entered on step 1: lp_phys.
+
+Omnibus Tests of Model Coefficients
+		Chi-square	df	Sig.
+Step 1	Step	3.122	3	.373
+	Block	3.122	3	.373
+	Model	2694.231	9	.000
+
+Model Summary
+Step	-2 Log likelihood	Cox & Snell R Square	Nagelkerke R Square
+1	7625.678(a)	.303	.404
+a	Estimation terminated at iteration number 5 because parameter estimates changed by less than .001.
+
+Hosmer and Lemeshow Test
+Step	Chi-square	df	Sig.
+1	35.517	8	.000
+
+Contingency Table for Hosmer and Lemeshow Test
+		died6m = 0		died6m = 1		Total
+		Observed	Expected	Observed	Expected
+Step 1	1	685	680.964	62	66.036	747
+	2	634	621.293	113	125.707	747
+	3	591	575.957	156	171.043	747
+	4	544	531.184	203	215.816	747
+	5	470	477.226	277	269.774	747
+	6	393	411.059	354	335.941	747
+	7	305	330.513	442	416.487	747
+	8	207	228.419	540	518.581	747
+	9	120	117.655	627	629.345	747
+	10	55	29.729	694	719.271	749
+
+Classification Table(a)
+			Predicted
+			died6m		Percentage Correct
+	Observed		0	1
+Step 1	died6m	0	3320	684	82.9
+		1	1175	2293	66.1
+	Overall Percentage				75.1
+a	The cut value is .500
+
+Variables in the Equation
+		B	S.E.	Wald	df	Sig.	Exp(B)	95% C.I.for EXP(B)
+								Lower	Upper
+Step 1(a)	age	.003	.002	2.899	1	.089	1.003	1.000	1.007
+	dzclass_n			1.267	3	.737
+	dzclass_n(1)	-.042	.068	.381	1	.537	.959	.839	1.096
+	dzclass_n(2)	.055	.083	.437	1	.509	1.056	.898	1.242
+	dzclass_n(3)	-.053	.150	.123	1	.726	.949	.707	1.274
+	lp_model	.656	.030	466.640	1	.000	1.928	1.816	2.046
+	lp_phys	.447	.025	314.430	1	.000	1.564	1.488	1.643
+	lp_phys * dzclass_n 			3.075	3	.380
+	lp_phys by dzclass_n(1)	-.045	.044	1.034	1	.309	.956	.877	1.042
+	lp_phys by dzclass_n(2)	.059	.055	1.165	1	.280	1.061	.953	1.181
+	lp_phys by dzclass_n(3)	-.026	.067	.147	1	.701	.974	.854	1.112
+	Constant	-.352	.125	7.891	1	.005	.703
+a	Variable(s) entered on step 1: lp_phys * dzclass_n .
+
+Variables Created or Modified	pr_main                                                         	Predicted probability
+	cook_main                                                       	Analog of Cook's influence statistics
+	lev_main                                                        	Leverage value
+	zr_main                                                         	Normalized residual
+
+Case Processing Summary
+Unweighted Cases(a)		N	Percent
+Selected Cases	Included in Analysis	7472	100.0
+	Missing Cases	0	.0
+	Total	7472	100.0
+Unselected Cases		0	.0
+Total		7472	100.0
+a	If weight is in effect, see classification table for the total number of cases.
+
+Dependent Variable Encoding
+Original Value	Internal Value
+0	0
+1	1
+
+Categorical Variables Codings
+		Frequency	Parameter coding
+			(1)	(2)	(3)
+dzclass_n	1.00	3557	.000	.000	.000
+	2.00	2310	1.000	.000	.000
+	3.00	1138	.000	1.000	.000
+	4.00	467	.000	.000	1.000
+
+Classification Table(a,b)
+			Predicted
+			died6m		Percentage Correct
+	Observed		0	1
+Step 0	died6m	0	4004	0	100.0
+		1	3468	0	.0
+	Overall Percentage				53.6
+a	Constant is included in the model.
+b	The cut value is .500
+
+Variables in the Equation
+		B	S.E.	Wald	df	Sig.	Exp(B)
+Step 0	Constant	-.144	.023	38.384	1	.000	.866
+
+Variables not in the Equation
+			Score	df	Sig.
+Step 0	Variables	age	99.680	1	.000
+		dzclass_n	364.004	3	.000
+		dzclass_n(1)	258.229	1	.000
+		dzclass_n(2)	55.906	1	.000
+		dzclass_n(3)	139.504	1	.000
+		lp_model	1641.765	1	.000
+		lp_phys	1727.146	1	.000
+	Overall Statistics		2228.892	6	.000
+
+Omnibus Tests of Model Coefficients
+		Chi-square	df	Sig.
+Step 1	Step	2691.109	6	.000
+	Block	2691.109	6	.000
+	Model	2691.109	6	.000
+
+Model Summary
+Step	-2 Log likelihood	Cox & Snell R Square	Nagelkerke R Square
+1	7628.800(a)	.302	.404
+a	Estimation terminated at iteration number 5 because parameter estimates changed by less than .001.
+
+Hosmer and Lemeshow Test
+Step	Chi-square	df	Sig.
+1	35.061	8	.000
+
+Contingency Table for Hosmer and Lemeshow Test
+		died6m = 0		died6m = 1		Total
+		Observed	Expected	Observed	Expected
+Step 1	1	686	681.899	61	65.101	747
+	2	635	622.373	112	124.627	747
+	3	587	576.328	160	170.672	747
+	4	546	530.433	201	216.567	747
+	5	461	475.678	286	271.322	747
+	6	406	409.321	341	337.679	747
+	7	304	329.674	443	417.326	747
+	8	206	229.334	541	517.666	747
+	9	117	118.559	630	628.441	747
+	10	56	30.402	693	718.598	749
+
+Classification Table(a)
+			Predicted
+			died6m		Percentage Correct
+	Observed		0	1
+Step 1	died6m	0	3321	683	82.9
+		1	1160	2308	66.6
+	Overall Percentage				75.3
+a	The cut value is .500
+
+Variables in the Equation
+		B	S.E.	Wald	df	Sig.	Exp(B)	95% C.I.for EXP(B)
+								Lower	Upper
+Step 1(a)	age	.003	.002	2.937	1	.087	1.003	1.000	1.007
+	dzclass_n			1.630	3	.653
+	dzclass_n(1)	-.030	.068	.192	1	.661	.971	.850	1.109
+	dzclass_n(2)	.068	.081	.712	1	.399	1.071	.913	1.255
+	dzclass_n(3)	-.077	.135	.324	1	.569	.926	.711	1.207
+	lp_model	.656	.030	467.304	1	.000	1.927	1.816	2.045
+	lp_phys	.443	.019	573.129	1	.000	1.557	1.502	1.615
+	Constant	-.353	.125	7.937	1	.005	.703
+a	Variable(s) entered on step 1: age, dzclass_n, lp_model, lp_phys.
+
+
+Case Processing Summary
+dzclass_n	Unweighted Cases(a)		N	Percent
+1.00	Selected Cases	Included in Analysis	3557	100.0
+		Missing Cases	0	.0
+		Total	3557	100.0
+	Unselected Cases		0	.0
+	Total		3557	100.0
+2.00	Selected Cases	Included in Analysis	2310	100.0
+		Missing Cases	0	.0
+		Total	2310	100.0
+	Unselected Cases		0	.0
+	Total		2310	100.0
+3.00	Selected Cases	Included in Analysis	1138	100.0
+		Missing Cases	0	.0
+		Total	1138	100.0
+	Unselected Cases		0	.0
+	Total		1138	100.0
+4.00	Selected Cases	Included in Analysis	467	100.0
+		Missing Cases	0	.0
+		Total	467	100.0
+	Unselected Cases		0	.0
+	Total		467	100.0
+a	If weight is in effect, see classification table for the total number of cases.
+
+Dependent Variable Encoding
+dzclass_n	Original Value	Internal Value
+1.00	0	0
+	1	1
+2.00	0	0
+	1	1
+3.00	0	0
+	1	1
+4.00	0	0
+	1	1
+
+Classification Table(a,b)
+				Predicted
+				died6m		Percentage Correct
+dzclass_n		Observed		0	1
+1.00	Step 0	died6m	0	1825	0	100.0
+			1	1732	0	.0
+		Overall Percentage				51.3
+2.00	Step 0	died6m	0	1558	0	100.0
+			1	752	0	.0
+		Overall Percentage				67.4
+3.00	Step 0	died6m	0	0	494	.0
+			1	0	644	100.0
+		Overall Percentage				56.6
+4.00	Step 0	died6m	0	0	127	.0
+			1	0	340	100.0
+		Overall Percentage				72.8
+a	Constant is included in the model.
+b	The cut value is .500
+
+Variables in the Equation
+dzclass_n			B	S.E.	Wald	df	Sig.	Exp(B)
+1.00	Step 0(a)	Constant	-.052	.034	2.431	1	.119	.949
+2.00	Step 0(a)	Constant	-.728	.044	269.116	1	.000	.483
+3.00	Step 0(a)	Constant	.265	.060	19.656	1	.000	1.304
+4.00	Step 0(a)	Constant	.985	.104	89.665	1	.000	2.677
+a	Variable(s) entered on step 1: age, lp_model, lp_phys.
+
+Variables not in the Equation
+dzclass_n				Score	df	Sig.
+1.00	Step 0	Variables	age	90.042	1	.000
+			lp_model	729.868	1	.000
+			lp_phys	852.977	1	.000
+		Overall Statistics		1060.409	3	.000
+2.00	Step 0	Variables	age	10.439	1	.001
+			lp_model	320.216	1	.000
+			lp_phys	294.010	1	.000
+		Overall Statistics		433.127	3	.000
+3.00	Step 0	Variables	age	20.109	1	.000
+			lp_model	236.861	1	.000
+			lp_phys	236.277	1	.000
+		Overall Statistics		336.587	3	.000
+4.00	Step 0	Variables	age	29.875	1	.000
+			lp_model	77.185	1	.000
+			lp_phys	105.781	1	.000
+		Overall Statistics		131.262	3	.000
+
+Omnibus Tests of Model Coefficients
+dzclass_n			Chi-square	df	Sig.
+1.00	Step 1	Step	1281.629	3	.000
+		Block	1281.629	3	.000
+		Model	1281.629	3	.000
+2.00	Step 1	Step	468.307	3	.000
+		Block	468.307	3	.000
+		Model	468.307	3	.000
+3.00	Step 1	Step	434.788	3	.000
+		Block	434.788	3	.000
+		Model	434.788	3	.000
+4.00	Step 1	Step	152.445	3	.000
+		Block	152.445	3	.000
+		Model	152.445	3	.000
+
+Model Summary
+dzclass_n	Step	-2 Log likelihood	Cox & Snell R Square	Nagelkerke R Square
+1.00	1	3646.988(a)	.303	.403
+2.00	1	2446.802(b)	.184	.256
+3.00	1	1122.986(c)	.318	.426
+4.00	1	394.120(d)	.279	.404
+a	Estimation terminated at iteration number 5 because parameter estimates changed by less than .001 for split file dzclass_n = 1.00.
+b	Estimation terminated at iteration number 5 because parameter estimates changed by less than .001 for split file dzclass_n = 2.00.
+c	Estimation terminated at iteration number 5 because parameter estimates changed by less than .001 for split file dzclass_n = 3.00.
+d	Estimation terminated at iteration number 5 because parameter estimates changed by less than .001 for split file dzclass_n = 4.00.
+
+Classification Table(a)
+				Predicted
+				died6m		Percentage Correct
+dzclass_n		Observed		0	1
+1.00	Step 1	died6m	0	1456	369	79.8
+			1	514	1218	70.3
+		Overall Percentage				75.2
+2.00	Step 1	died6m	0	1438	120	92.3
+			1	480	272	36.2
+		Overall Percentage				74.0
+3.00	Step 1	died6m	0	363	131	73.5
+			1	136	508	78.9
+		Overall Percentage				76.5
+4.00	Step 1	died6m	0	63	64	49.6
+			1	30	310	91.2
+		Overall Percentage				79.9
+a	The cut value is .500
+
+Variables in the Equation
+			B	S.E.	Wald	df	Sig.	Exp(B)	95% C.I.for EXP(B)
+dzclass_n									Lower	Upper
+1.00	Step 1(a)	age	.005	.002	4.593	1	.032	1.005	1.000	1.010
+		lp_model	.588	.040	218.633	1	.000	1.800	1.665	1.945
+		lp_phys	.456	.026	318.887	1	.000	1.578	1.501	1.659
+		Constant	-.481	.158	9.320	1	.002	.618
+2.00	Step 1(a)	age	-.003	.004	.548	1	.459	.997	.990	1.004
+		lp_model	.701	.063	123.468	1	.000	2.016	1.781	2.281
+		lp_phys	.398	.037	113.284	1	.000	1.489	1.384	1.603
+		Constant	.030	.261	.013	1	.908	1.031
+3.00	Step 1(a)	age	.006	.007	.820	1	.365	1.006	.993	1.019
+		lp_model	.886	.088	102.338	1	.000	2.425	2.043	2.880
+		lp_phys	.485	.050	95.089	1	.000	1.624	1.473	1.790
+		Constant	-.495	.420	1.391	1	.238	.610
+4.00	Step 1(a)	age	.008	.008	.924	1	.336	1.008	.992	1.025
+		lp_model	.599	.119	25.247	1	.000	1.820	1.441	2.299
+		lp_phys	.422	.063	44.451	1	.000	1.524	1.347	1.725
+		Constant	-.677	.525	1.665	1	.197	.508
+a	Variable(s) entered on step 1: age, lp_model, lp_phys.
+
+
+Variables Entered/Removed(a)
+Model	Variables Entered	Variables Removed	Method
+1	lp_phys, dz_cancer, age, dz_coma, dz_copd, lp_model(b)	.	Enter
+a	Dependent Variable: died6m
+b	All requested variables entered.
+
+Coefficients(a)
+		Unstandardized Coefficients		Standardized Coefficients	t	Sig.	Collinearity Statistics
+Model		B	Std. Error	Beta			Tolerance	VIF
+1	(Constant)	.405	.021		19.700	.000
+	age	.001	.000	.026	2.632	.008	.929	1.077
+	dz_copd	-.031	.012	-.029	-2.673	.008	.792	1.262
+	dz_cancer	.023	.014	.017	1.609	.108	.887	1.127
+	dz_coma	-.016	.021	-.008	-.759	.448	.890	1.123
+	lp_model	.097	.004	.287	23.977	.000	.658	1.521
+	lp_phys	.077	.003	.323	28.054	.000	.711	1.407
+a	Dependent Variable: died6m
+
+Collinearity Diagnostics(a)
+		Eigenvalue	Condition Index	Variance Proportions
+Model	Dimension			(Constant)	age	dz_copd	dz_cancer	dz_coma	lp_model	lp_phys
+1	1	2.630	1.000	.01	.01	.03	.02	.01	.00	.00
+	2	1.780	1.216	.00	.00	.04	.01	.05	.14	.14
+	3	1.005	1.618	.00	.00	.04	.44	.27	.00	.00
+	4	.744	1.880	.00	.00	.13	.12	.51	.06	.18
+	5	.471	2.362	.00	.00	.00	.05	.01	.70	.67
+	6	.343	2.771	.02	.02	.76	.36	.14	.06	.00
+	7	.028	9.642	.97	.97	.01	.01	.00	.03	.00
+a	Dependent Variable: died6m
+
+
+Case Processing Summary
+Unweighted Cases(a)		N	Percent
+Selected Cases	Included in Analysis	7472	100.0
+	Missing Cases	0	.0
+	Total	7472	100.0
+Unselected Cases		0	.0
+Total		7472	100.0
+a	If weight is in effect, see classification table for the total number of cases.
+
+Dependent Variable Encoding
+Original Value	Internal Value
+0	0
+1	1
+
+Categorical Variables Codings
+		Frequency	Parameter coding
+			(1)	(2)	(3)
+dzclass_n	1.00	3557	.000	.000	.000
+	2.00	2310	1.000	.000	.000
+	3.00	1138	.000	1.000	.000
+	4.00	467	.000	.000	1.000
+
+Classification Table(a,b)
+			Predicted
+			died6m		Percentage Correct
+	Observed		0	1
+Step 0	died6m	0	4004	0	100.0
+		1	3468	0	.0
+	Overall Percentage				53.6
+a	Constant is included in the model.
+b	The cut value is .500
+
+Variables in the Equation
+		B	S.E.	Wald	df	Sig.	Exp(B)
+Step 0	Constant	-.144	.023	38.384	1	.000	.866
+
+Variables not in the Equation
+			Score	df	Sig.
+Step 0	Variables	age	99.680	1	.000
+		age_ln_age	99.309	1	.000
+		dzclass_n	364.004	3	.000
+		dzclass_n(1)	258.229	1	.000
+		dzclass_n(2)	55.906	1	.000
+		dzclass_n(3)	139.504	1	.000
+		lp_model	1641.765	1	.000
+		lp_phys	1727.146	1	.000
+	Overall Statistics		2228.991	7	.000
+
+Omnibus Tests of Model Coefficients
+		Chi-square	df	Sig.
+Step 1	Step	2691.116	7	.000
+	Block	2691.116	7	.000
+	Model	2691.116	7	.000
+
+Model Summary
+Step	-2 Log likelihood	Cox & Snell R Square	Nagelkerke R Square
+1	7628.793(a)	.302	.404
+a	Estimation terminated at iteration number 5 because parameter estimates changed by less than .001.
+
+Classification Table(a)
+			Predicted
+			died6m		Percentage Correct
+	Observed		0	1
+Step 1	died6m	0	3319	685	82.9
+		1	1158	2310	66.6
+	Overall Percentage				75.3
+a	The cut value is .500
+
+Variables in the Equation
+		B	S.E.	Wald	df	Sig.	Exp(B)	95% C.I.for EXP(B)
+								Lower	Upper
+Step 1(a)	age	.008	.053	.021	1	.885	1.008	.908	1.118
+	age_ln_age	-.001	.011	.007	1	.934	.999	.979	1.020
+	dzclass_n			1.580	3	.664
+	dzclass_n(1)	-.030	.068	.196	1	.658	.970	.850	1.108
+	dzclass_n(2)	.067	.083	.663	1	.415	1.070	.910	1.257
+	dzclass_n(3)	-.077	.135	.326	1	.568	.926	.711	1.206
+	lp_model	.656	.030	467.231	1	.000	1.927	1.816	2.045
+	lp_phys	.443	.019	572.996	1	.000	1.557	1.502	1.615
+	Constant	-.401	.591	.460	1	.498	.670
+a	Variable(s) entered on step 1: age, age_ln_age, dzclass_n, lp_model, lp_phys.
+
+
+Statistics
+	infl
+N	Valid	7472
+	Missing	0
+
+infl
+		Frequency	Percent	Valid Percent	Cumulative Percent
+Valid	.00	7150	95.7	95.7	95.7
+	1.00	322	4.3	4.3	100.0
+	Total	7472	100.0	100.0
+
+
+Case Processing Summary
+	Cases
+	Valid		Missing		Total
+	N	Percent	N	Percent	N	Percent
+infl * died6m	7472	100.0%	0	.0%	7472	100.0%
+
+infl * died6m Crosstabulation
+			died6m		Total
+			0	1
+infl	.00	Count	3833	3317	7150
+		% within infl	53.6%	46.4%	100.0%
+	1.00	Count	171	151	322
+		% within infl	53.1%	46.9%	100.0%
+Total		Count	4004	3468	7472
+		% within infl	53.6%	46.4%	100.0%
+
+
+Descriptive Statistics
+	N	Minimum	Maximum	Mean	Std. Deviation
+cook_full	7472	.00000	.12106	.0014540	.00447302
+lev_full	7472	.00019	.02980	.0013383	.00137710
+zr_full	7472	-11.50670	7.01055	-.0127761	1.03400115
+dev_full	7472	-3.12838	2.79820	-.0309531	1.00982452
+cook_main	7472	.00000	.03080	.0009853	.00207156
+lev_main	7472	.00016	.00589	.0009368	.00069362
+zr_main	7472	-11.39044	6.94342	-.0127509	1.03575483
+Valid N (listwise)	7472
+
+
+
+
+Case Processing Summary
+Unweighted Cases(a)		N	Percent
+Selected Cases	Included in Analysis	7150	100.0
+	Missing Cases	0	.0
+	Total	7150	100.0
+Unselected Cases		0	.0
+Total		7150	100.0
+a	If weight is in effect, see classification table for the total number of cases.
+
+Dependent Variable Encoding
+Original Value	Internal Value
+0	0
+1	1
+
+Categorical Variables Codings
+		Frequency	Parameter coding
+			(1)	(2)	(3)
+dzclass_n	1.00	3501	.000	.000	.000
+	2.00	2286	1.000	.000	.000
+	3.00	1124	.000	1.000	.000
+	4.00	239	.000	.000	1.000
+
+Classification Table(a,b)
+			Predicted
+			died6m		Percentage Correct
+	Observed		0	1
+Step 0	died6m	0	3833	0	100.0
+		1	3317	0	.0
+	Overall Percentage				53.6
+a	Constant is included in the model.
+b	The cut value is .500
+
+Variables in the Equation
+		B	S.E.	Wald	df	Sig.	Exp(B)
+Step 0	Constant	-.145	.024	37.174	1	.000	.865
+
+Variables not in the Equation
+			Score	df	Sig.
+Step 0	Variables	age	108.167	1	.000
+		dzclass_n	460.079	3	.000
+		dzclass_n(1)	272.286	1	.000
+		dzclass_n(2)	58.660	1	.000
+		dzclass_n(3)	222.743	1	.000
+		lp_model	1820.649	1	.000
+		lp_phys	1933.313	1	.000
+	Overall Statistics		2450.151	6	.000
+
+Omnibus Tests of Model Coefficients
+		Chi-square	df	Sig.
+Step 1	Step	3106.130	6	.000
+	Block	3106.130	6	.000
+	Model	3106.130	6	.000
+
+Model Summary
+Step	-2 Log likelihood	Cox & Snell R Square	Nagelkerke R Square
+1	6768.603(a)	.352	.471
+a	Estimation terminated at iteration number 6 because parameter estimates changed by less than .001.
+
+Classification Table(a)
+			Predicted
+			died6m		Percentage Correct
+	Observed		0	1
+Step 1	died6m	0	3206	627	83.6
+		1	1035	2282	68.8
+	Overall Percentage				76.8
+a	The cut value is .500
+
+Variables in the Equation
+		B	S.E.	Wald	df	Sig.	Exp(B)	95% C.I.for EXP(B)
+								Lower	Upper
+Step 1(a)	age	.002	.002	1.245	1	.264	1.002	.998	1.006
+	dzclass_n			2.081	3	.556
+	dzclass_n(1)	.025	.071	.127	1	.722	1.026	.893	1.178
+	dzclass_n(2)	-.003	.085	.002	1	.969	.997	.844	1.177
+	dzclass_n(3)	.553	.398	1.936	1	.164	1.739	.798	3.791
+	lp_model	.809	.036	515.177	1	.000	2.246	2.094	2.409
+	lp_phys	.523	.021	601.917	1	.000	1.688	1.619	1.760
+	Constant	-.233	.136	2.941	1	.086	.792
+a	Variable(s) entered on step 1: age, dzclass_n, lp_model, lp_phys.
+

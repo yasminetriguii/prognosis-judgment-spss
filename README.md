@@ -85,8 +85,8 @@ Not used, and why: MANOVA (there is no set of correlated outcomes) and Cronbach'
 syntax/            SPSS syntax, stages 00-08 (00 runs everything)
 tools/             session bootstrap, GitHub sync, clipboard export, figure and diagram generators
 results/
-  tables/          OMS tab-delimited exports of every SPSS pivot table
-  spss_output/     .spv viewer files and PDF exports per stage
+  tables/          OMS tab-delimited exports of every SPSS pivot table (reported run)
+  spss_output/     where each stage writes its .spv viewer and PDF export (see folder README)
   figure_data/     CSVs written by SPSS for the figures
   key_results.json headline estimates transcribed from SPSS output
 validation/        independent re-estimation and comparison table

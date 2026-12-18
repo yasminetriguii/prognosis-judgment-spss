@@ -1,0 +1,7 @@
+# Data files are downloaded by syntax/01_acquire.sps; provenance is tracked instead.
+data/raw/*.csv
+data/processed/*.sav
+*.sav.bak
+~*
+.DS_Store
+__pycache__/

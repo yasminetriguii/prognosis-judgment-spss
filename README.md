@@ -2,7 +2,7 @@
 
 **A statistical evaluation in IBM SPSS Statistics of whether a prognostic model adds information to physicians' own survival estimates, and where the two disagree.**
 
-[Technical report (PDF)](report/technical_report.pdf) · [Methodology](docs/methodology.md) · [Development log](DEVELOPMENT_LOG.md) · [Screenshots](docs/screenshots/README.md) · [Data dictionary](docs/data_dictionary.md) · [SPSS syntax](syntax/)
+[Technical report (PDF)](report/technical_report.pdf) · [Methodology](docs/methodology.md) · [Development log](DEVELOPMENT_LOG.md) · [Screenshots](docs/screenshots/README.md) · [Data dictionary](docs/data_dictionary.md) · [SPSS syntax](syntax/) · [Project summary](docs/PROJECT_SUMMARY.md) · [Portfolio index](docs/PORTFOLIO.md)
 
 ![Pipeline](docs/diagrams/pipeline_architecture.png)
 

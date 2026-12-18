@@ -1,0 +1,573 @@
+# IBM SPSS Statistics 31 - OMS tab-delimited export of every pivot table in syntax/03_*.sps
+# Clean end-to-end run, 2026-12-17. SPSS "Notes" tables (run metadata) removed.
+
+
+Group Statistics
+	has_prg	N	Mean	Std. Deviation	Std. Error Mean
+age	0	1633	62.5809784018	15.32842930829	.37931897031
+	1	7472	62.6660873890	15.65205887691	.18107272660
+num_co	0	1633	1.7593386405	1.27581675246	.03157149941
+	1	7472	1.8925321199	1.35784988001	.01570844973
+sps	0	1632	26.1029661808	11.73455172713	.29047343901
+	1	7472	25.3998258873	9.44747377316	.10929423720
+aps	0	1632	38.1225490196	21.92663048861	.54276498260
+	1	7472	37.4834047109	19.43375894606	.22482177892
+surv6m	0	1632	.4992436399	.27216705286	.00673713847
+	1	7472	.5246500084	.24882891249	.00287860722
+scoma	0	1632	14.7481617647	28.50214847158	.70553330697
+	1	7472	11.4710920771	23.67023977677	.27383201721
+
+Independent Samples Test
+		t-test for Equality of Means
+		t	df	Significance		Mean Difference	Std. Error Difference	95% Confidence Interval of the Difference
+				One-Sided p	Two-Sided p			Lower	Upper
+age	Equal variances assumed	-.200	9103	.421	.842	-.08510898720	.42599137105	-.92014776143	.74992978702
+	Equal variances not assumed	-.202	2432.932	.420	.840	-.08510898720	.42032155971	-.90933414822	.73911617381
+num_co	Equal variances assumed	-3.629	9103	.000	.000	-.13319347938	.03670031637	-.20513434316	-.06125261559
+	Equal variances not assumed	-3.777	2506.489	.000	.000	-.13319347938	.03526350760	-.20234207529	-.06404488346
+sps	Equal variances assumed	2.600	9102	.005	.009	.70314029347	.27040086793	.17309384664	1.23318674031
+	Equal variances not assumed	2.266	2116.243	.012	.024	.70314029347	.31035471490	.09450813194	1.31177245500
+aps	Equal variances assumed	1.175	9102	.120	.240	.63914430869	.54383311260	-.42689076438	1.70517938175
+	Equal variances not assumed	1.088	2224.394	.138	.277	.63914430869	.58748502842	-.51293206454	1.79122068191
+surv6m	Equal variances assumed	-3.673	9102	.000	.000	-.02540636852	.00691748835	-.03896619971	-.01184653733
+	Equal variances not assumed	-3.468	2264.406	.000	.001	-.02540636852	.00732635068	-.03977343136	-.01103930568
+scoma	Equal variances assumed	4.874	9102	.000	.000	3.27706968762	.67232279343	1.95916597485	4.59497340039
+	Equal variances not assumed	4.330	2148.745	.000	.000	3.27706968762	.75680989746	1.79291354469	4.76122583055
+
+Homogeneity of Variance Test
+		Levene's Test for Equality of Variances
+		F	Sig.
+age	Equal variances assumed	.261	.609
+num_co	Equal variances assumed	2.297	.130
+sps	Equal variances assumed	65.153	.000
+aps	Equal variances assumed	33.763	.000
+surv6m	Equal variances assumed	38.188	.000
+scoma	Equal variances assumed	84.457	.000
+
+
+Case Processing Summary
+	Cases
+	Valid		Missing		Total
+	N	Percent	N	Percent	N	Percent
+has_prg * died6m	9105	100.0%	0	.0%	9105	100.0%
+has_prg * dzclass_n	9105	100.0%	0	.0%	9105	100.0%
+has_prg * dnr_n	9075	99.7%	30	.3%	9105	100.0%
+
+Crosstab
+			died6m		Total
+			0	1
+has_prg	0	Count	836	797	1633
+		% within has_prg	51.2%	48.8%	100.0%
+	1	Count	4004	3468	7472
+		% within has_prg	53.6%	46.4%	100.0%
+Total		Count	4840	4265	9105
+		% within has_prg	53.2%	46.8%	100.0%
+
+Chi-Square Tests
+	Value	df	Asymptotic Significance (2-sided)	Exact Sig. (2-sided)	Exact Sig. (1-sided)
+Pearson Chi-Square	3.081(a)	1	.079
+Continuity Correction(b)	2.986	1	.084
+Likelihood Ratio	3.078	1	.079
+Fisher's Exact Test				.080	.042
+Linear-by-Linear Association	3.081	1	.079
+N of Valid Cases	9105
+a	0 cells (.0%) have expected count less than 5. The minimum expected count is 764.94.
+b	Computed only for a 2x2 table
+
+Symmetric Measures
+		Value	Approximate Significance
+Nominal by Nominal	Phi	-.018	.079
+	Cramer's V	.018	.079
+N of Valid Cases		9105
+
+Crosstab
+			dzclass_n				Total
+			1.00	2.00	3.00	4.00
+has_prg	0	Count	670	552	282	129	1633
+		% within has_prg	41.0%	33.8%	17.3%	7.9%	100.0%
+	1	Count	3557	2310	1138	467	7472
+		% within has_prg	47.6%	30.9%	15.2%	6.3%	100.0%
+Total		Count	4227	2862	1420	596	9105
+		% within has_prg	46.4%	31.4%	15.6%	6.5%	100.0%
+
+Chi-Square Tests
+	Value	df	Asymptotic Significance (2-sided)
+Pearson Chi-Square	25.178(a)	3	.000
+Likelihood Ratio	25.148	3	.000
+Linear-by-Linear Association	22.359	1	.000
+N of Valid Cases	9105
+a	0 cells (.0%) have expected count less than 5. The minimum expected count is 106.89.
+
+Symmetric Measures
+		Value	Approximate Significance
+Nominal by Nominal	Phi	.053	.000
+	Cramer's V	.053	.000
+N of Valid Cases		9105
+
+Crosstab
+			dnr_n			Total
+			.00	1.00	2.00
+has_prg	0	Count	1081	29	519	1629
+		% within has_prg	66.4%	1.8%	31.9%	100.0%
+	1	Count	4799	210	2437	7446
+		% within has_prg	64.5%	2.8%	32.7%	100.0%
+Total		Count	5880	239	2956	9075
+		% within has_prg	64.8%	2.6%	32.6%	100.0%
+
+Chi-Square Tests
+	Value	df	Asymptotic Significance (2-sided)
+Pearson Chi-Square	6.552(a)	2	.038
+Likelihood Ratio	7.111	2	.029
+Linear-by-Linear Association	1.186	1	.276
+N of Valid Cases	9075
+a	0 cells (.0%) have expected count less than 5. The minimum expected count is 42.90.
+
+Symmetric Measures
+		Value	Approximate Significance
+Nominal by Nominal	Phi	.027	.038
+	Cramer's V	.027	.038
+N of Valid Cases		9075
+
+
+Descriptive Statistics
+	N	Minimum	Maximum	Mean	Std. Deviation	Skewness		Kurtosis
+	Statistic	Statistic	Statistic	Statistic	Statistic	Statistic	Std. Error	Statistic	Std. Error
+age	7472	18.11899000	101.84796000	62.6660873890	15.65205887691	-.506	.028	-.159	.057
+num_co	7472	.00000000	9.00000000	1.8925321199	1.35784988001	.818	.028	.619	.057
+edu	6283	.00000000	31.00000000	11.7413655897	3.42074311488	-.067	.031	1.553	.062
+scoma	7472	.00000000	100.00000000	11.4710920771	23.67023977677	2.393	.028	5.290	.057
+sps	7472	1.19995120	98.00000000	25.3998258873	9.44747377316	1.468	.028	5.344	.057
+aps	7472	.00000000	143.00000000	37.4834047109	19.43375894606	.911	.028	1.023	.057
+adlsc	7472	.00000000	7.07324220	1.8781969248	2.05544284402	.961	.028	-.122	.057
+surv6m	7472	.00000000	.93994141	.5246500084	.24882891249	-.568	.028	-.723	.057
+prg6m	7472	.00000000	1.00000000	.4996786915	.30436700075	-.200	.028	-1.157	.057
+surv2m	7472	.00000000	.96398926	.6407062668	.24118910634	-1.059	.028	.248	.057
+prg2m	7456	.00000000	1.00000000	.6187686289	.29836714242	-.628	.028	-.818	.057
+div_prob	7472	-.84	.95	-.0250	.26941	-.021	.028	.161	.057
+meanbp	7471	.00000000	195.00000000	85.0167313613	27.68210463118	.271	.028	-.321	.057
+hrt	7471	.00000000	300.00000000	97.2102393580	31.33237273284	.231	.028	.529	.057
+resp	7471	.00000000	90.00000000	23.3775933610	9.57204632427	.492	.028	1.071	.057
+temp	7471	31.69922000	41.69531000	37.0962088703	1.25522636762	.312	.028	-.443	.057
+Valid N (listwise)	6267
+
+
+Statistics
+		female	dzclass_n	race_n	income_n	dnr_n	ca_n	died6m	phys_band	disagree_cat
+N	Valid	7472	7472	7439	7472	7446	7472	7472	7472	7472
+	Missing	0	0	33	0	26	0	0	0	0
+
+female
+		Frequency	Percent	Valid Percent	Cumulative Percent
+Valid	0	4143	55.4	55.4	55.4
+	1	3329	44.6	44.6	100.0
+	Total	7472	100.0	100.0
+
+dzclass_n
+		Frequency	Percent	Valid Percent	Cumulative Percent
+Valid	1.00	3557	47.6	47.6	47.6
+	2.00	2310	30.9	30.9	78.5
+	3.00	1138	15.2	15.2	93.8
+	4.00	467	6.3	6.3	100.0
+	Total	7472	100.0	100.0
+
+race_n
+		Frequency	Percent	Valid Percent	Cumulative Percent
+Valid	1.00	5935	79.4	79.8	79.8
+	2.00	1132	15.1	15.2	95.0
+	3.00	237	3.2	3.2	98.2
+	4.00	60	.8	.8	99.0
+	5.00	75	1.0	1.0	100.0
+	Total	7439	99.6	100.0
+Missing	System	33	.4
+Total		7472	100.0
+
+income_n
+		Frequency	Percent	Valid Percent	Cumulative Percent
+Valid	1.00	2471	33.1	33.1	33.1
+	2.00	1257	16.8	16.8	49.9
+	3.00	872	11.7	11.7	61.6
+	4.00	572	7.7	7.7	69.2
+	9.00	2300	30.8	30.8	100.0
+	Total	7472	100.0	100.0
+
+dnr_n
+		Frequency	Percent	Valid Percent	Cumulative Percent
+Valid	.00	4799	64.2	64.5	64.5
+	1.00	210	2.8	2.8	67.3
+	2.00	2437	32.6	32.7	100.0
+	Total	7446	99.7	100.0
+Missing	System	26	.3
+Total		7472	100.0
+
+ca_n
+		Frequency	Percent	Valid Percent	Cumulative Percent
+Valid	.00	4916	65.8	65.8	65.8
+	1.00	1054	14.1	14.1	79.9
+	2.00	1502	20.1	20.1	100.0
+	Total	7472	100.0	100.0
+
+died6m
+		Frequency	Percent	Valid Percent	Cumulative Percent
+Valid	0	4004	53.6	53.6	53.6
+	1	3468	46.4	46.4	100.0
+	Total	7472	100.0	100.0
+
+phys_band
+		Frequency	Percent	Valid Percent	Cumulative Percent
+Valid	1.00	2067	27.7	27.7	27.7
+	2.00	1925	25.8	25.8	53.4
+	3.00	1709	22.9	22.9	76.3
+	4.00	1771	23.7	23.7	100.0
+	Total	7472	100.0	100.0
+
+disagree_cat
+		Frequency	Percent	Valid Percent	Cumulative Percent
+Valid	1.00	1828	24.5	24.5	24.5
+	2.00	4261	57.0	57.0	81.5
+	3.00	1383	18.5	18.5	100.0
+	Total	7472	100.0	100.0
+
+
+Case Processing Summary
+	Cases
+	Valid		Missing		Total
+	N	Percent	N	Percent	N	Percent
+dzclass_n * died6m	7472	100.0%	0	.0%	7472	100.0%
+
+dzclass_n * died6m Crosstabulation
+			died6m		Total
+			0	1
+dzclass_n	1.00	Count	1825	1732	3557
+		% within dzclass_n	51.3%	48.7%	100.0%
+	2.00	Count	1558	752	2310
+		% within dzclass_n	67.4%	32.6%	100.0%
+	3.00	Count	494	644	1138
+		% within dzclass_n	43.4%	56.6%	100.0%
+	4.00	Count	127	340	467
+		% within dzclass_n	27.2%	72.8%	100.0%
+Total		Count	4004	3468	7472
+		% within dzclass_n	53.6%	46.4%	100.0%
+
+Chi-Square Tests
+	Value	df	Asymptotic Significance (2-sided)
+Pearson Chi-Square	364.004(a)	3	.000
+Likelihood Ratio	371.844	3	.000
+Linear-by-Linear Association	50.730	1	.000
+N of Valid Cases	7472
+a	0 cells (.0%) have expected count less than 5. The minimum expected count is 216.75.
+
+
+Case Processing Summary
+	Cases
+	Valid		Missing		Total
+	N	Percent	N	Percent	N	Percent
+prg6m	7472	100.0%	0	.0%	7472	100.0%
+surv6m	7472	100.0%	0	.0%	7472	100.0%
+div_prob	7472	100.0%	0	.0%	7472	100.0%
+
+Descriptives
+			Statistic	Std. Error
+prg6m	Mean		.4996786915	.00352110627
+	95% Confidence Interval for Mean	Lower Bound	.4927763318
+		Upper Bound	.5065810512
+	5% Trimmed Mean		.5007404100
+	Median		.5000000000
+	Variance		.093
+	Std. Deviation		.30436700075
+	Minimum		.00000000
+	Maximum		1.00000000
+	Range		1.00000000
+	Interquartile Range		.55000000
+	Skewness		-.200	.028
+	Kurtosis		-1.157	.057
+surv6m	Mean		.5246500084	.00287860722
+	95% Confidence Interval for Mean	Lower Bound	.5190071277
+		Upper Bound	.5302928890
+	5% Trimmed Mean		.5336382319
+	Median		.5778808590
+	Variance		.062
+	Std. Deviation		.24882891249
+	Minimum		.00000000
+	Maximum		.93994141
+	Range		.93994141
+	Interquartile Range		.37200928
+	Skewness		-.568	.028
+	Kurtosis		-.723	.057
+div_prob	Mean		-.0250	.00312
+	95% Confidence Interval for Mean	Lower Bound	-.0311
+		Upper Bound	-.0189
+	5% Trimmed Mean		-.0249
+	Median		-.0119
+	Variance		.073
+	Std. Deviation		.26941
+	Minimum		-.84
+	Maximum		.95
+	Range		1.78
+	Interquartile Range		.34
+	Skewness		-.021	.028
+	Kurtosis		.161	.057
+
+Tests of Normality
+	Kolmogorov-Smirnov(a)
+	Statistic	df	Sig.
+prg6m	.113	7472	.000
+surv6m	.089	7472	.000
+div_prob	.026	7472	.000
+a	Lilliefors Significance Correction
+
+Case Processing Summary
+		Cases
+		Valid		Missing		Total
+	dzclass_n	N	Percent	N	Percent	N	Percent
+prg6m	1.00	3557	100.0%	0	.0%	3557	100.0%
+	2.00	2310	100.0%	0	.0%	2310	100.0%
+	3.00	1138	100.0%	0	.0%	1138	100.0%
+	4.00	467	100.0%	0	.0%	467	100.0%
+surv6m	1.00	3557	100.0%	0	.0%	3557	100.0%
+	2.00	2310	100.0%	0	.0%	2310	100.0%
+	3.00	1138	100.0%	0	.0%	1138	100.0%
+	4.00	467	100.0%	0	.0%	467	100.0%
+div_prob	1.00	3557	100.0%	0	.0%	3557	100.0%
+	2.00	2310	100.0%	0	.0%	2310	100.0%
+	3.00	1138	100.0%	0	.0%	1138	100.0%
+	4.00	467	100.0%	0	.0%	467	100.0%
+
+Descriptives
+	dzclass_n			Statistic	Std. Error
+prg6m	1.00	Mean		.4885912882	.00524845305
+		95% Confidence Interval for Mean	Lower Bound	.4783010067
+			Upper Bound	.4988815696
+		5% Trimmed Mean		.4884645963
+		Median		.5000000000
+		Variance		.098
+		Std. Deviation		.31302083786
+		Minimum		.00000000
+		Maximum		1.00000000
+		Range		1.00000000
+		Interquartile Range		.55000000
+		Skewness		-.120	.041
+		Kurtosis		-1.253	.082
+	2.00	Mean		.6038256294	.00525746449
+		95% Confidence Interval for Mean	Lower Bound	.5935157841
+			Upper Bound	.6141354748
+		5% Trimmed Mean		.6151842232
+		Median		.6050000000
+		Variance		.064
+		Std. Deviation		.25268667320
+		Minimum		.00000000
+		Maximum		1.00000000
+		Range		1.00000000
+		Interquartile Range		.30000000
+		Skewness		-.642	.051
+		Kurtosis		-.260	.102
+	3.00	Mean		.4268891714	.00857815579
+		95% Confidence Interval for Mean	Lower Bound	.4100583785
+			Upper Bound	.4437199642
+		5% Trimmed Mean		.4194638518
+		Median		.5000000000
+		Variance		.084
+		Std. Deviation		.28937769973
+		Minimum		.00000000
+		Maximum		1.00000000
+		Range		1.00000000
+		Interquartile Range		.40000000
+		Skewness		.188	.073
+		Kurtosis		-1.005	.145
+	4.00	Mean		.2463445182	.01348057881
+		95% Confidence Interval for Mean	Lower Bound	.2198542680
+			Upper Bound	.2728347684
+		5% Trimmed Mean		.2222112539
+		Median		.1000000000
+		Variance		.085
+		Std. Deviation		.29131777218
+		Minimum		.00000000
+		Maximum		1.00000000
+		Range		1.00000000
+		Interquartile Range		.49987500
+		Skewness		.998	.113
+		Kurtosis		-.289	.225
+surv6m	1.00	Mean		.5012681092	.00419601410
+		95% Confidence Interval for Mean	Lower Bound	.4930412725
+			Upper Bound	.5094949459
+		5% Trimmed Mean		.5080131454
+		Median		.5489501950
+		Variance		.063
+		Std. Deviation		.25025275753
+		Minimum		.00000000
+		Maximum		.93994141
+		Range		.93994141
+		Interquartile Range		.38995361
+		Skewness		-.450	.041
+		Kurtosis		-.851	.082
+	2.00	Mean		.6519468623	.00398553827
+		95% Confidence Interval for Mean	Lower Bound	.6441312540
+			Upper Bound	.6597624707
+		5% Trimmed Mean		.6692671416
+		Median		.7004394530
+		Variance		.037
+		Std. Deviation		.19155477128
+		Minimum		.00000000
+		Maximum		.93798828
+		Range		.93798828
+		Interquartile Range		.21496582
+		Skewness		-1.354	.051
+		Kurtosis		1.750	.102
+	3.00	Mean		.4309398726	.00671684101
+		95% Confidence Interval for Mean	Lower Bound	.4177610772
+			Upper Bound	.4441186679
+		5% Trimmed Mean		.4332500209
+		Median		.4544677735
+		Variance		.051
+		Std. Deviation		.22658763127
+		Minimum		.00000000
+		Maximum		.89489746
+		Range		.89489746
+		Interquartile Range		.35548401
+		Skewness		-.241	.073
+		Kurtosis		-.888	.145
+	4.00	Mean		.3014290604	.01053064610
+		95% Confidence Interval for Mean	Lower Bound	.2807356277
+			Upper Bound	.3221224931
+		5% Trimmed Mean		.2923716147
+		Median		.2789916990
+		Variance		.052
+		Std. Deviation		.22756918709
+		Minimum		.00000000
+		Maximum		.81188965
+		Range		.81188965
+		Interquartile Range		.38496399
+		Skewness		.389	.113
+		Kurtosis		-.900	.225
+div_prob	1.00	Mean		-.0127	.00467
+		95% Confidence Interval for Mean	Lower Bound	-.0218
+			Upper Bound	-.0035
+		5% Trimmed Mean		-.0112
+		Median		.0000
+		Variance		.078
+		Std. Deviation		.27864
+		Minimum		-.84
+		Maximum		.90
+		Range		1.74
+		Interquartile Range		.35
+		Skewness		-.125	.041
+		Kurtosis		.037	.082
+	2.00	Mean		-.0481	.00507
+		95% Confidence Interval for Mean	Lower Bound	-.0581
+			Upper Bound	-.0382
+		5% Trimmed Mean		-.0462
+		Median		-.0324
+		Variance		.059
+		Std. Deviation		.24359
+		Minimum		-.81
+		Maximum		.93
+		Range		1.74
+		Interquartile Range		.31
+		Skewness		-.114	.051
+		Kurtosis		.476	.102
+	3.00	Mean		-.0041	.00830
+		95% Confidence Interval for Mean	Lower Bound	-.0203
+			Upper Bound	.0122
+		5% Trimmed Mean		-.0065
+		Median		-.0070
+		Variance		.078
+		Std. Deviation		.28012
+		Minimum		-.79
+		Maximum		.95
+		Range		1.73
+		Interquartile Range		.38
+		Skewness		.174	.073
+		Kurtosis		-.072	.145
+	4.00	Mean		-.0551	.01308
+		95% Confidence Interval for Mean	Lower Bound	-.0808
+			Upper Bound	-.0294
+		5% Trimmed Mean		-.0609
+		Median		-.0469
+		Variance		.080
+		Std. Deviation		.28275
+		Minimum		-.76
+		Maximum		.86
+		Range		1.61
+		Interquartile Range		.37
+		Skewness		.297	.113
+		Kurtosis		.259	.225
+
+Tests of Normality
+		Kolmogorov-Smirnov(a)			Shapiro-Wilk
+	dzclass_n	Statistic	df	Sig.	Statistic	df	Sig.
+prg6m	1.00	.107	3557	.000	.934	3557	.000
+	2.00	.133	2310	.000	.945	2310	.000
+	3.00	.119	1138	.000	.947	1138	.000
+	4.00	.240	467	.000	.810	467	.000
+surv6m	1.00	.078	3557	.000	.949	3557	.000
+	2.00	.120	2310	.000	.886	2310	.000
+	3.00	.051	1138	.000	.969	1138	.000
+	4.00	.093	467	.000	.944	467	.000
+div_prob	1.00	.037	3557	.000	.995	3557	.000
+	2.00	.032	2310	.000	.994	2310	.000
+	3.00	.031	1138	.010	.997	1138	.017
+	4.00	.072	467	.000	.990	467	.002
+a	Lilliefors Significance Correction
+
+
+Statistics
+	prg6m
+N	Valid	7472
+	Missing	0
+
+
+a	Based on availability of workspace memory
+
+Correlations
+			prg6m	surv6m	prg2m	surv2m	sps	aps	scoma	age	adlsc
+Spearman's rho	prg6m	Correlation Coefficient	1.000	.533(***)	.895(***)	.520(***)	-.299(***)	-.268(***)	-.279(***)	-.129(***)	-.157(***)
+		Sig. (2-tailed)	.	.000	.000	.000	.000	.000	.000	.000	.000
+		N	7472	7472	7456	7472	7472	7472	7472	7472	7472
+	surv6m	Correlation Coefficient	.533(***)	1.000	.516(***)	.968(***)	-.640(***)	-.471(***)	-.431(***)	-.227(***)	-.136(***)
+		Sig. (2-tailed)	.000	.	.000	.000	.000	.000	.000	.000	.000
+		N	7472	7472	7456	7472	7472	7472	7472	7472	7472
+	prg2m	Correlation Coefficient	.895(***)	.516(***)	1.000	.554(***)	-.410(***)	-.396(***)	-.357(***)	-.096(***)	-.152(***)
+		Sig. (2-tailed)	.000	.000	.	.000	.000	.000	.000	.000	.000
+		N	7456	7456	7456	7456	7456	7456	7456	7456	7456
+	surv2m	Correlation Coefficient	.520(***)	.968(***)	.554(***)	1.000	-.732(***)	-.581(***)	-.496(***)	-.219(***)	-.140(***)
+		Sig. (2-tailed)	.000	.000	.000	.	.000	.000	.000	.000	.000
+		N	7472	7472	7456	7472	7472	7472	7472	7472	7472
+	sps	Correlation Coefficient	-.299(***)	-.640(***)	-.410(***)	-.732(***)	1.000	.775(***)	.234(***)	-.116(***)	.084(***)
+		Sig. (2-tailed)	.000	.000	.000	.000	.	.000	.000	.000	.000
+		N	7472	7472	7456	7472	7472	7472	7472	7472	7472
+	aps	Correlation Coefficient	-.268(***)	-.471(***)	-.396(***)	-.581(***)	.775(***)	1.000	.264(***)	.015	.087(***)
+		Sig. (2-tailed)	.000	.000	.000	.000	.000	.	.000	.183	.000
+		N	7472	7472	7456	7472	7472	7472	7472	7472	7472
+	scoma	Correlation Coefficient	-.279(***)	-.431(***)	-.357(***)	-.496(***)	.234(***)	.264(***)	1.000	.043(***)	.121(***)
+		Sig. (2-tailed)	.000	.000	.000	.000	.000	.000	.	.000	.000
+		N	7472	7472	7456	7472	7472	7472	7472	7472	7472
+	age	Correlation Coefficient	-.129(***)	-.227(***)	-.096(***)	-.219(***)	-.116(***)	.015	.043(***)	1.000	.129(***)
+		Sig. (2-tailed)	.000	.000	.000	.000	.000	.183	.000	.	.000
+		N	7472	7472	7456	7472	7472	7472	7472	7472	7472
+	adlsc	Correlation Coefficient	-.157(***)	-.136(***)	-.152(***)	-.140(***)	.084(***)	.087(***)	.121(***)	.129(***)	1.000
+		Sig. (2-tailed)	.000	.000	.000	.000	.000	.000	.000	.000	.
+		N	7472	7472	7456	7472	7472	7472	7472	7472	7472
+***	Correlation is significant at the 0.001 level (2-tailed).
+
+
+
+Case Processing Summary
+	Cases
+	Included		Excluded		Total
+	N	Percent	N	Percent	N	Percent
+died6m  * phys_band	7472	100.0%	0	.0%	7472	100.0%
+risk_phys  * phys_band	7472	100.0%	0	.0%	7472	100.0%
+risk_model  * phys_band	7472	100.0%	0	.0%	7472	100.0%
+
+Report
+phys_band		died6m	risk_phys	risk_model
+1.00	Mean	.81	.9054	.6626
+	N	2067	2067	2067
+2.00	Mean	.50	.5624	.4919
+	N	1925	1925	1925
+3.00	Mean	.31	.3328	.3856
+	N	1709	1709	1709
+4.00	Mean	.17	.1218	.3254
+	N	1771	1771	1771
+Total	Mean	.46	.5003	.4753
+	N	7472	7472	7472
+

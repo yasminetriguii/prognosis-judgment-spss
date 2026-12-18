@@ -1,0 +1,684 @@
+# IBM SPSS Statistics 31 - OMS tab-delimited export of every pivot table in syntax/05_*.sps
+# Clean end-to-end run, 2026-12-17. SPSS "Notes" tables (run metadata) removed.
+
+
+Case Processing Summary
+	Total N	N of Events	Censored
+phys_band			N	Percent
+1.00	2067	1785	282	13.6%
+2.00	1925	1194	731	38.0%
+3.00	1709	704	1005	58.8%
+4.00	1771	449	1322	74.6%
+Overall	7472	4132	3340	44.7%
+
+Means and Medians for Survival Time
+	Mean(a)				Median
+	Estimate	Std. Error	95% Confidence Interval		Estimate	Std. Error	95% Confidence Interval
+phys_band			Lower Bound	Upper Bound			Lower Bound	Upper Bound
+1.00	88.034	2.800	82.546	93.521	20.000	.874	18.286	21.714
+2.00	195.377	3.448	188.619	202.136	177.000	11.475	154.509	199.491
+3.00	260.756	3.399	254.094	267.417	.	.	.	.
+4.00	305.210	2.731	299.856	310.563	.	.	.	.
+Overall	206.668	1.826	203.089	210.247	236.000	11.179	214.090	257.910
+a	Estimation is limited to the largest survival time if it is censored.
+
+Overall Comparisons
+	Chi-Square	df	Sig.
+Log Rank (Mantel-Cox)         	2676.823	3	.000
+Breslow (Generalized Wilcoxon)	2808.877	3	.000
+Tarone-Ware                   	2774.943	3	.000
+Test of equality of survival distributions for the different levels of phys_band.
+
+
+Case Processing Summary
+	Total N	N of Events	Censored
+disagree_cat			N	Percent
+1.00	1828	1198	630	34.5%
+2.00	4261	2228	2033	47.7%
+3.00	1383	706	677	49.0%
+Overall	7472	4132	3340	44.7%
+
+Means and Medians for Survival Time
+	Mean(a)				Median
+	Estimate	Std. Error	95% Confidence Interval		Estimate	Std. Error	95% Confidence Interval
+disagree_cat			Lower Bound	Upper Bound			Lower Bound	Upper Bound
+1.00	175.261	3.648	168.110	182.412	113.000	10.972	91.496	134.504
+2.00	215.329	2.418	210.590	220.068	297.000	.	.	.
+3.00	221.497	4.164	213.337	229.658	327.000	.	.	.
+Overall	206.668	1.826	203.089	210.247	236.000	11.179	214.090	257.910
+a	Estimation is limited to the largest survival time if it is censored.
+
+Overall Comparisons
+	Chi-Square	df	Sig.
+Log Rank (Mantel-Cox)         	112.403	2	.000
+Test of equality of survival distributions for the different levels of disagree_cat.
+
+
+Case Processing Summary
+	Total N	N of Events	Censored
+dzclass_n			N	Percent
+1.00	3557	1959	1598	44.9%
+2.00	2310	983	1327	57.4%
+3.00	1138	837	301	26.4%
+4.00	467	353	114	24.4%
+Overall	7472	4132	3340	44.7%
+
+Means and Medians for Survival Time
+	Mean(a)				Median
+	Estimate	Std. Error	95% Confidence Interval		Estimate	Std. Error	95% Confidence Interval
+dzclass_n			Lower Bound	Upper Bound			Lower Bound	Upper Bound
+1.00	197.441	2.739	192.073	202.809	210.000	21.046	168.750	251.250
+2.00	254.829	2.989	248.970	260.687	.	.	.	.
+3.00	176.888	4.115	168.822	184.953	136.000	9.240	117.889	154.111
+4.00	111.297	7.035	97.508	125.086	15.000	1.662	11.742	18.258
+Overall	206.668	1.826	203.089	210.247	236.000	11.179	214.090	257.910
+a	Estimation is limited to the largest survival time if it is censored.
+
+Overall Comparisons
+	Chi-Square	df	Sig.
+Log Rank (Mantel-Cox)         	511.049	3	.000
+Test of equality of survival distributions for the different levels of dzclass_n.
+
+
+Life Table
+First-order Controls		Interval Start Time	Number Entering Interval	Number Withdrawing during Interval	Number Exposed to Risk	Number of Terminal Events	Proportion Terminating	Proportion Surviving	Cumulative Proportion Surviving at End of Interval	Std. Error of Cumulative Proportion Surviving at End of Interval	Probability Density	Std. Error of Probability Density	Hazard Rate	Std. Error of Hazard Rate
+phys_band	1.00	0	2067	0	2067.000	1197	.58	.42	.42	.01	.019	.000	.03	.00
+		30	870	0	870.000	221	.25	.75	.31	.01	.004	.000	.01	.00
+		60	649	0	649.000	109	.17	.83	.26	.01	.002	.000	.01	.00
+		90	540	0	540.000	67	.12	.88	.23	.01	.001	.000	.00	.00
+		120	473	0	473.000	44	.09	.91	.21	.01	.001	.000	.00	.00
+		150	429	0	429.000	26	.06	.94	.19	.01	.000	.000	.00	.00
+		180	403	0	403.000	24	.06	.94	.18	.01	.000	.000	.00	.00
+		210	379	0	379.000	30	.08	.92	.17	.01	.000	.000	.00	.00
+		240	349	0	349.000	16	.05	.95	.16	.01	.000	.000	.00	.00
+		270	333	0	333.000	18	.05	.95	.15	.01	.000	.000	.00	.00
+		300	315	0	315.000	14	.04	.96	.15	.01	.000	.000	.00	.00
+		330	301	2	300.000	16	.05	.95	.14	.01	.000	.000	.00	.00
+		360	283	280	143.000	3	.02	.98	.13	.01	.000	.000	.00	.00
+	2.00	0	1925	0	1925.000	428	.22	.78	.78	.01	.007	.000	.01	.00
+		30	1497	0	1497.000	198	.13	.87	.67	.01	.003	.000	.00	.00
+		60	1299	0	1299.000	124	.10	.90	.61	.01	.002	.000	.00	.00
+		90	1175	0	1175.000	93	.08	.92	.56	.01	.002	.000	.00	.00
+		120	1082	0	1082.000	69	.06	.94	.53	.01	.001	.000	.00	.00
+		150	1013	0	1013.000	54	.05	.95	.50	.01	.001	.000	.00	.00
+		180	959	0	959.000	57	.06	.94	.47	.01	.001	.000	.00	.00
+		210	902	0	902.000	46	.05	.95	.44	.01	.001	.000	.00	.00
+		240	856	0	856.000	39	.05	.95	.42	.01	.001	.000	.00	.00
+		270	817	0	817.000	36	.04	.96	.41	.01	.001	.000	.00	.00
+		300	781	0	781.000	27	.03	.97	.39	.01	.000	.000	.00	.00
+		330	754	12	748.000	19	.03	.97	.38	.01	.000	.000	.00	.00
+		360	723	719	363.500	4	.01	.99	.38	.01	.000	.000	.00	.00
+	3.00	0	1709	0	1709.000	203	.12	.88	.88	.01	.004	.000	.00	.00
+		30	1506	0	1506.000	110	.07	.93	.82	.01	.002	.000	.00	.00
+		60	1396	0	1396.000	63	.05	.95	.78	.01	.001	.000	.00	.00
+		90	1333	0	1333.000	53	.04	.96	.75	.01	.001	.000	.00	.00
+		120	1280	0	1280.000	60	.05	.95	.71	.01	.001	.000	.00	.00
+		150	1220	0	1220.000	41	.03	.97	.69	.01	.001	.000	.00	.00
+		180	1179	0	1179.000	25	.02	.98	.68	.01	.000	.000	.00	.00
+		210	1154	0	1154.000	41	.04	.96	.65	.01	.001	.000	.00	.00
+		240	1113	0	1113.000	33	.03	.97	.63	.01	.001	.000	.00	.00
+		270	1080	0	1080.000	26	.02	.98	.62	.01	.001	.000	.00	.00
+		300	1054	0	1054.000	23	.02	.98	.60	.01	.000	.000	.00	.00
+		330	1031	10	1026.000	22	.02	.98	.59	.01	.000	.000	.00	.00
+		360	999	995	501.500	4	.01	.99	.59	.01	.000	.000	.00	.00
+	4.00	0	1771	0	1771.000	92	.05	.95	.95	.01	.002	.000	.00	.00
+		30	1679	0	1679.000	71	.04	.96	.91	.01	.001	.000	.00	.00
+		60	1608	0	1608.000	51	.03	.97	.88	.01	.001	.000	.00	.00
+		90	1557	0	1557.000	34	.02	.98	.86	.01	.001	.000	.00	.00
+		120	1523	0	1523.000	24	.02	.98	.85	.01	.000	.000	.00	.00
+		150	1499	0	1499.000	28	.02	.98	.83	.01	.001	.000	.00	.00
+		180	1471	0	1471.000	35	.02	.98	.81	.01	.001	.000	.00	.00
+		210	1436	0	1436.000	32	.02	.98	.79	.01	.001	.000	.00	.00
+		240	1404	0	1404.000	26	.02	.98	.78	.01	.000	.000	.00	.00
+		270	1378	0	1378.000	20	.01	.99	.77	.01	.000	.000	.00	.00
+		300	1358	0	1358.000	17	.01	.99	.76	.01	.000	.000	.00	.00
+		330	1341	15	1333.500	16	.01	.99	.75	.01	.000	.000	.00	.00
+		360	1310	1307	656.500	3	.00	1.00	.74	.01	.000	.000	.00	.00
+
+Median Survival Time
+First-order Controls		Med Time
+phys_band	1.00	25.90
+	2.00	178.06
+	3.00	360.00
+	4.00	360.00
+
+
+Case Processing Summary
+		N	Percent
+Cases available in analysis	Event(a)	3468	46.4%
+	Censored	4004	53.6%
+	Total	7472	100.0%
+Cases dropped	Cases with missing values	0	.0%
+	Cases with negative time	0	.0%
+	Censored cases before the earliest event in a stratum	0	.0%
+	Total	0	.0%
+Total		7472	100.0%
+a	Dependent Variable: time6
+
+Categorical Variable Codings(a)
+		Frequency	(1)	(2)	(3)
+dzclass_n(b)	1.00=ARF/MOSF	3557	0	0	0
+	2.00=COPD/CHF/Cirrhosis	2310	1	0	0
+	3.00=Cancer	1138	0	1	0
+	4.00=Coma	467	0	0	1
+a	Category variable: dzclass_n (Disease class)
+b	Indicator Parameter Coding
+
+Omnibus Tests of Model Coefficients
+-2 Log Likelihood
+59951.778
+
+Omnibus Tests of Model Coefficients(a)
+-2 Log Likelihood	Overall (score)			Change From Previous Step			Change From Previous Block
+	Chi-square	df	Sig.	Chi-square	df	Sig.	Chi-square	df	Sig.
+57527.808	3371.741	5	.000	2423.969	5	.000	2423.969	5	.000
+a	Beginning Block Number 1. Method = Enter
+
+Variables in the Equation
+	B	SE	Wald	df	Sig.	Exp(B)	95.0% CI for Exp(B)
+							Lower	Upper
+age	.005	.001	20.621	1	.000	1.005	1.003	1.008
+dzclass_n			106.231	3	.000
+dzclass_n(1)	-.261	.045	33.187	1	.000	.770	.705	.842
+dzclass_n(2)	-.167	.046	12.959	1	.000	.846	.773	.927
+dzclass_n(3)	.392	.060	42.381	1	.000	1.480	1.315	1.666
+lp_model	.497	.010	2330.905	1	.000	1.643	1.610	1.677
+
+Variables not in the Equation(a)
+	Score	df	Sig.
+lp_phys	1032.126	1	.000
+a	Residual Chi Square = 1032.126 with 1 df Sig. = .000
+
+Omnibus Tests of Model Coefficients(a)
+-2 Log Likelihood	Overall (score)			Change From Previous Step			Change From Previous Block
+	Chi-square	df	Sig.	Chi-square	df	Sig.	Chi-square	df	Sig.
+56545.785	4363.782	6	.000	982.023	1	.000	982.023	1	.000
+a	Beginning Block Number 2. Method = Enter
+
+Variables in the Equation
+	B	SE	Wald	df	Sig.	Exp(B)	95.0% CI for Exp(B)
+							Lower	Upper
+age	.003	.001	8.819	1	.003	1.003	1.001	1.006
+dzclass_n			39.681	3	.000
+dzclass_n(1)	-.178	.045	15.424	1	.000	.837	.766	.915
+dzclass_n(2)	-.181	.046	15.269	1	.000	.834	.762	.914
+dzclass_n(3)	.157	.061	6.692	1	.010	1.170	1.039	1.318
+lp_model	.356	.012	954.483	1	.000	1.427	1.395	1.460
+lp_phys	.293	.009	1035.107	1	.000	1.340	1.316	1.364
+
+Covariate Means
+	Mean
+age	62.666
+dzclass_n(1)	.309
+dzclass_n(2)	.152
+dzclass_n(3)	.063
+lp_model	.021
+lp_phys	.154
+
+
+Case Processing Summary
+		N	Percent
+Cases available in analysis	Event(a)	3468	46.4%
+	Censored	4004	53.6%
+	Total	7472	100.0%
+Cases dropped	Cases with missing values	0	.0%
+	Cases with negative time	0	.0%
+	Censored cases before the earliest event in a stratum	0	.0%
+	Total	0	.0%
+Total		7472	100.0%
+a	Dependent Variable: time6
+
+Categorical Variable Codings(a)
+		Frequency	(1)	(2)	(3)
+dzclass_n(b)	1.00=ARF/MOSF	3557	0	0	0
+	2.00=COPD/CHF/Cirrhosis	2310	1	0	0
+	3.00=Cancer	1138	0	1	0
+	4.00=Coma	467	0	0	1
+a	Category variable: dzclass_n (Disease class)
+b	Indicator Parameter Coding
+
+Omnibus Tests of Model Coefficients
+-2 Log Likelihood
+59951.778
+
+Omnibus Tests of Model Coefficients(a)
+-2 Log Likelihood	Overall (score)			Change From Previous Step			Change From Previous Block
+	Chi-square	df	Sig.	Chi-square	df	Sig.	Chi-square	df	Sig.
+57367.507	2976.269	5	.000	2584.270	5	.000	2584.270	5	.000
+a	Beginning Block Number 1. Method = Enter
+
+Variables in the Equation
+	B	SE	Wald	df	Sig.	Exp(B)	95.0% CI for Exp(B)
+							Lower	Upper
+age	.007	.001	38.961	1	.000	1.007	1.005	1.009
+dzclass_n			125.856	3	.000
+dzclass_n(1)	-.391	.045	76.094	1	.000	.676	.620	.739
+dzclass_n(2)	-.076	.046	2.698	1	.100	.927	.847	1.015
+dzclass_n(3)	.322	.060	28.390	1	.000	1.380	1.226	1.553
+lp_phys	.384	.008	2128.991	1	.000	1.467	1.444	1.492
+
+Variables not in the Equation(a)
+	Score	df	Sig.
+lp_model	988.264	1	.000
+a	Residual Chi Square = 988.264 with 1 df Sig. = .000
+
+Omnibus Tests of Model Coefficients(a)
+-2 Log Likelihood	Overall (score)			Change From Previous Step			Change From Previous Block
+	Chi-square	df	Sig.	Chi-square	df	Sig.	Chi-square	df	Sig.
+56545.785	4363.782	6	.000	821.722	1	.000	821.722	1	.000
+a	Beginning Block Number 2. Method = Enter
+
+Variables in the Equation
+	B	SE	Wald	df	Sig.	Exp(B)	95.0% CI for Exp(B)
+							Lower	Upper
+age	.003	.001	8.819	1	.003	1.003	1.001	1.006
+dzclass_n			39.681	3	.000
+dzclass_n(1)	-.178	.045	15.424	1	.000	.837	.766	.915
+dzclass_n(2)	-.181	.046	15.269	1	.000	.834	.762	.914
+dzclass_n(3)	.157	.061	6.692	1	.010	1.170	1.039	1.318
+lp_phys	.293	.009	1035.107	1	.000	1.340	1.316	1.364
+lp_model	.356	.012	954.483	1	.000	1.427	1.395	1.460
+
+Covariate Means
+	Mean
+age	62.666
+dzclass_n(1)	.309
+dzclass_n(2)	.152
+dzclass_n(3)	.063
+lp_phys	.154
+lp_model	.021
+
+
+Case Processing Summary
+		N	Percent
+Cases available in analysis	Event(a)	3468	46.4%
+	Censored	4004	53.6%
+	Total	7472	100.0%
+Cases dropped	Cases with missing values	0	.0%
+	Cases with negative time	0	.0%
+	Censored cases before the earliest event in a stratum	0	.0%
+	Total	0	.0%
+Total		7472	100.0%
+a	Dependent Variable: time6
+
+Categorical Variable Codings(a)
+		Frequency	(1)	(2)	(3)
+dzclass_n(b)	1.00=ARF/MOSF	3557	0	0	0
+	2.00=COPD/CHF/Cirrhosis	2310	1	0	0
+	3.00=Cancer	1138	0	1	0
+	4.00=Coma	467	0	0	1
+a	Category variable: dzclass_n (Disease class)
+b	Indicator Parameter Coding
+
+Omnibus Tests of Model Coefficients
+-2 Log Likelihood
+59951.778
+
+Omnibus Tests of Model Coefficients(a)
+-2 Log Likelihood	Overall (score)			Change From Previous Step			Change From Previous Block
+	Chi-square	df	Sig.	Chi-square	df	Sig.	Chi-square	df	Sig.
+56545.785	4363.782	6	.000	3405.992	6	.000	3405.992	6	.000
+a	Beginning Block Number 1. Method = Enter
+
+Variables in the Equation
+	B	SE	Wald	df	Sig.	Exp(B)	95.0% CI for Exp(B)
+							Lower	Upper
+age	.003	.001	8.819	1	.003	1.003	1.001	1.006
+dzclass_n			39.681	3	.000
+dzclass_n(1)	-.178	.045	15.424	1	.000	.837	.766	.915
+dzclass_n(2)	-.181	.046	15.269	1	.000	.834	.762	.914
+dzclass_n(3)	.157	.061	6.692	1	.010	1.170	1.039	1.318
+lp_model	.356	.012	954.483	1	.000	1.427	1.395	1.460
+lp_phys	.293	.009	1035.107	1	.000	1.340	1.316	1.364
+
+Variables not in the Equation(a)
+	Score	df	Sig.
+lp_phys*dzclass_n	3.967	3	.265
+lp_phys*dzclass_n(1)	.000	1	.989
+lp_phys*dzclass_n(2)	3.231	1	.072
+lp_phys*dzclass_n(3)	1.137	1	.286
+a	Residual Chi Square = 3.967 with 3 df Sig. = .265
+
+Omnibus Tests of Model Coefficients(a)
+-2 Log Likelihood	Overall (score)			Change From Previous Step			Change From Previous Block
+	Chi-square	df	Sig.	Chi-square	df	Sig.	Chi-square	df	Sig.
+56541.800	4594.311	9	.000	3.985	3	.263	3.985	3	.263
+a	Beginning Block Number 2. Method = Enter
+
+Variables in the Equation
+	B	SE	Wald	df	Sig.	Exp(B)	95.0% CI for Exp(B)
+							Lower	Upper
+age	.003	.001	8.574	1	.003	1.003	1.001	1.006
+dzclass_n			17.851	3	.000
+dzclass_n(1)	-.171	.047	13.005	1	.000	.843	.768	.925
+dzclass_n(2)	-.129	.055	5.498	1	.019	.879	.789	.979
+dzclass_n(3)	.091	.096	.900	1	.343	1.095	.908	1.322
+lp_model	.356	.012	952.375	1	.000	1.427	1.395	1.459
+lp_phys	.298	.012	664.251	1	.000	1.347	1.317	1.378
+lp_phys*dzclass_n			3.965	3	.265
+lp_phys*dzclass_n(1)	-.006	.022	.065	1	.798	.994	.953	1.038
+lp_phys*dzclass_n(2)	-.038	.023	2.810	1	.094	.963	.921	1.006
+lp_phys*dzclass_n(3)	.022	.029	.580	1	.446	1.023	.966	1.083
+
+Covariate Means
+	Mean
+age	62.666
+dzclass_n(1)	.309
+dzclass_n(2)	.152
+dzclass_n(3)	.063
+lp_model	.021
+lp_phys	.154
+lp_phys*dzclass_n(1)	-.157
+lp_phys*dzclass_n(2)	.077
+lp_phys*dzclass_n(3)	.128
+
+
+Case Processing Summary
+dzclass_n			N	Percent
+1.00	Cases available in analysis	Event(a)	1732	48.7%
+		Censored	1825	51.3%
+		Total	3557	100.0%
+	Cases dropped	Cases with missing values	0	.0%
+		Cases with negative time	0	.0%
+		Censored cases before the earliest event in a stratum	0	.0%
+		Total	0	.0%
+	Total		3557	100.0%
+2.00	Cases available in analysis	Event(a)	752	32.6%
+		Censored	1558	67.4%
+		Total	2310	100.0%
+	Cases dropped	Cases with missing values	0	.0%
+		Cases with negative time	0	.0%
+		Censored cases before the earliest event in a stratum	0	.0%
+		Total	0	.0%
+	Total		2310	100.0%
+3.00	Cases available in analysis	Event(a)	644	56.6%
+		Censored	494	43.4%
+		Total	1138	100.0%
+	Cases dropped	Cases with missing values	0	.0%
+		Cases with negative time	0	.0%
+		Censored cases before the earliest event in a stratum	0	.0%
+		Total	0	.0%
+	Total		1138	100.0%
+4.00	Cases available in analysis	Event(a)	340	72.8%
+		Censored	127	27.2%
+		Total	467	100.0%
+	Cases dropped	Cases with missing values	0	.0%
+		Cases with negative time	0	.0%
+		Censored cases before the earliest event in a stratum	0	.0%
+		Total	0	.0%
+	Total		467	100.0%
+a	Dependent Variable: time6
+
+Omnibus Tests of Model Coefficients
+dzclass_n	-2 Log Likelihood
+1.00	27317.222
+2.00	11374.550
+3.00	8604.629
+4.00	3848.914
+
+Omnibus Tests of Model Coefficients(a)
+	-2 Log Likelihood	Overall (score)			Change From Previous Step			Change From Previous Block
+dzclass_n		Chi-square	df	Sig.	Chi-square	df	Sig.	Chi-square	df	Sig.
+1.00	25764.058	1858.775	3	.000	1553.164	3	.000	1553.164	3	.000
+2.00	10832.431	789.933	3	.000	542.119	3	.000	542.119	3	.000
+3.00	8012.388	714.004	3	.000	592.241	3	.000	592.241	3	.000
+4.00	3624.322	233.922	3	.000	224.592	3	.000	224.592	3	.000
+a	Beginning Block Number 1. Method = Enter
+
+Variables in the Equation
+		B	SE	Wald	df	Sig.	Exp(B)	95.0% CI for Exp(B)
+dzclass_n								Lower	Upper
+1.00	age	.004	.001	7.600	1	.006	1.004	1.001	1.007
+	lp_model	.344	.016	489.375	1	.000	1.411	1.368	1.455
+	lp_phys	.282	.012	538.964	1	.000	1.326	1.294	1.358
+2.00	age	.001	.003	.079	1	.779	1.001	.996	1.006
+	lp_model	.416	.029	206.457	1	.000	1.516	1.433	1.605
+	lp_phys	.285	.022	162.429	1	.000	1.330	1.273	1.389
+3.00	age	.005	.004	1.578	1	.209	1.005	.997	1.012
+	lp_model	.412	.026	247.411	1	.000	1.510	1.434	1.589
+	lp_phys	.329	.022	229.814	1	.000	1.389	1.331	1.449
+4.00	age	-.001	.004	.030	1	.862	.999	.991	1.007
+	lp_model	.286	.037	58.284	1	.000	1.331	1.237	1.433
+	lp_phys	.273	.030	82.312	1	.000	1.314	1.239	1.394
+
+Covariate Means
+dzclass_n		Mean
+1.00	age	60.617
+	lp_model	.145
+	lp_phys	.223
+2.00	age	65.609
+	lp_model	-.663
+	lp_phys	-.508
+3.00	age	62.092
+	lp_model	.488
+	lp_phys	.505
+4.00	age	65.112
+	lp_model	1.315
+	lp_phys	2.053
+
+
+Case Processing Summary
+		N	Percent
+Cases available in analysis	Event(a)	3468	46.4%
+	Censored	4004	53.6%
+	Total	7472	100.0%
+Cases dropped	Cases with missing values	0	.0%
+	Cases with negative time	0	.0%
+	Censored cases before the earliest event in a stratum	0	.0%
+	Total	0	.0%
+Total		7472	100.0%
+a	Dependent Variable: time6
+
+Categorical Variable Codings(a)
+		Frequency	(1)	(2)	(3)
+dzclass_n(b)	1.00=ARF/MOSF	3557	0	0	0
+	2.00=COPD/CHF/Cirrhosis	2310	1	0	0
+	3.00=Cancer	1138	0	1	0
+	4.00=Coma	467	0	0	1
+a	Category variable: dzclass_n (Disease class)
+b	Indicator Parameter Coding
+
+Omnibus Tests of Model Coefficients
+-2 Log Likelihood
+59951.778
+
+Omnibus Tests of Model Coefficients(a)
+-2 Log Likelihood	Overall (score)			Change From Previous Step			Change From Previous Block
+	Chi-square	df	Sig.	Chi-square	df	Sig.	Chi-square	df	Sig.
+56452.919	4447.099	7	.000	3498.858	7	.000	3498.858	7	.000
+a	Beginning Block Number 1. Method = Enter
+
+Variables in the Equation
+	B	SE	Wald	df	Sig.	Exp(B)	95.0% CI for Exp(B)
+							Lower	Upper
+age	.004	.001	9.364	1	.002	1.004	1.001	1.006
+dzclass_n			36.918	3	.000
+dzclass_n(1)	-.185	.045	16.580	1	.000	.831	.760	.909
+dzclass_n(2)	-.178	.046	14.736	1	.000	.837	.764	.917
+dzclass_n(3)	.131	.061	4.638	1	.031	1.140	1.012	1.285
+lp_model	.350	.012	905.311	1	.000	1.419	1.387	1.451
+lp_phys	.522	.026	405.360	1	.000	1.685	1.601	1.772
+T_COV_	-.072	.008	89.070	1	.000	.930	.916	.944
+
+Covariate Means
+	Mean
+age	61.607
+dzclass_n(1)	.372
+dzclass_n(2)	.150
+dzclass_n(3)	.034
+lp_model	-.490
+lp_phys	-.575
+T_COV_	-2.563
+
+
+Case Processing Summary
+		N	Percent
+Cases available in analysis	Event(a)	3468	46.4%
+	Censored	4004	53.6%
+	Total	7472	100.0%
+Cases dropped	Cases with missing values	0	.0%
+	Cases with negative time	0	.0%
+	Censored cases before the earliest event in a stratum	0	.0%
+	Total	0	.0%
+Total		7472	100.0%
+a	Dependent Variable: time6
+
+Categorical Variable Codings(a)
+		Frequency	(1)	(2)	(3)
+dzclass_n(b)	1.00=ARF/MOSF	3557	0	0	0
+	2.00=COPD/CHF/Cirrhosis	2310	1	0	0
+	3.00=Cancer	1138	0	1	0
+	4.00=Coma	467	0	0	1
+a	Category variable: dzclass_n (Disease class)
+b	Indicator Parameter Coding
+
+Omnibus Tests of Model Coefficients
+-2 Log Likelihood
+59951.778
+
+Omnibus Tests of Model Coefficients(a)
+-2 Log Likelihood	Overall (score)			Change From Previous Step			Change From Previous Block
+	Chi-square	df	Sig.	Chi-square	df	Sig.	Chi-square	df	Sig.
+56471.566	4491.441	7	.000	3480.212	7	.000	3480.212	7	.000
+a	Beginning Block Number 1. Method = Enter
+
+Variables in the Equation
+	B	SE	Wald	df	Sig.	Exp(B)	95.0% CI for Exp(B)
+							Lower	Upper
+age	.004	.001	10.778	1	.001	1.004	1.002	1.006
+dzclass_n			42.439	3	.000
+dzclass_n(1)	-.205	.046	20.300	1	.000	.814	.745	.890
+dzclass_n(2)	-.180	.046	14.999	1	.000	.836	.763	.915
+dzclass_n(3)	.145	.061	5.679	1	.017	1.156	1.026	1.303
+lp_model	.591	.030	392.331	1	.000	1.806	1.704	1.915
+lp_phys	.293	.009	1022.494	1	.000	1.340	1.317	1.365
+T_COV_	-.081	.010	70.423	1	.000	.923	.905	.940
+
+Covariate Means
+	Mean
+age	61.607
+dzclass_n(1)	.372
+dzclass_n(2)	.150
+dzclass_n(3)	.034
+lp_model	-.490
+lp_phys	-.575
+T_COV_	-2.147
+
+
+Case Processing Summary
+		N	Percent
+Cases available in analysis	Event(a)	3468	46.4%
+	Censored	4004	53.6%
+	Total	7472	100.0%
+Cases dropped	Cases with missing values	0	.0%
+	Cases with negative time	0	.0%
+	Censored cases before the earliest event in a stratum	0	.0%
+	Total	0	.0%
+Total		7472	100.0%
+a	Dependent Variable: time6
+
+Stratum Status(a)
+Stratum	Strata label	Event	Censored	Censored Percent
+    1.00	ARF/MOSF                                                                                                                	1732	1825	51.3%
+    2.00	COPD/CHF/Cirrhosis                                                                                                      	752	1558	67.4%
+    3.00	Cancer                                                                                                                  	644	494	43.4%
+    4.00	Coma                                                                                                                    	340	127	27.2%
+Total		3468	4004	53.6%
+a	The strata variable is : Disease class                                                                                                                                                                                                                                                    
+
+Omnibus Tests of Model Coefficients
+-2 Log Likelihood
+51145.315
+
+Omnibus Tests of Model Coefficients(a)
+-2 Log Likelihood	Overall (score)			Change From Previous Step			Change From Previous Block
+	Chi-square	df	Sig.	Chi-square	df	Sig.	Chi-square	df	Sig.
+48259.716	3473.012	3	.000	2885.599	3	.000	2885.599	3	.000
+a	Beginning Block Number 1. Method = Enter
+
+Variables in the Equation
+	B	SE	Wald	df	Sig.	Exp(B)
+age	.003	.001	6.168	1	.013	1.003
+lp_model	.360	.012	972.340	1	.000	1.434
+lp_phys	.291	.009	1015.028	1	.000	1.337
+
+Covariate Means
+	Mean
+age	62.666
+lp_model	.021
+lp_phys	.154
+
+Variables Created or Modified	PR1_1	Partial residual for age
+	PR2_1	Partial residual for dzclass_n(1)
+	PR3_1	Partial residual for dzclass_n(2)
+	PR4_1	Partial residual for dzclass_n(3)
+	PR5_1	Partial residual for lp_model
+	PR6_1	Partial residual for lp_phys
+
+Case Processing Summary
+		N	Percent
+Cases available in analysis	Event(a)	3468	46.4%
+	Censored	4004	53.6%
+	Total	7472	100.0%
+Cases dropped	Cases with missing values	0	.0%
+	Cases with negative time	0	.0%
+	Censored cases before the earliest event in a stratum	0	.0%
+	Total	0	.0%
+Total		7472	100.0%
+a	Dependent Variable: time6
+
+Categorical Variable Codings(a)
+		Frequency	(1)	(2)	(3)
+dzclass_n(b)	1.00=ARF/MOSF	3557	0	0	0
+	2.00=COPD/CHF/Cirrhosis	2310	1	0	0
+	3.00=Cancer	1138	0	1	0
+	4.00=Coma	467	0	0	1
+a	Category variable: dzclass_n (Disease class)
+b	Indicator Parameter Coding
+
+Omnibus Tests of Model Coefficients
+-2 Log Likelihood
+59951.778
+
+Omnibus Tests of Model Coefficients(a)
+-2 Log Likelihood	Overall (score)			Change From Previous Step			Change From Previous Block
+	Chi-square	df	Sig.	Chi-square	df	Sig.	Chi-square	df	Sig.
+56545.785	4363.782	6	.000	3405.992	6	.000	3405.992	6	.000
+a	Beginning Block Number 1. Method = Enter
+
+Variables in the Equation
+	B	SE	Wald	df	Sig.	Exp(B)
+age	.003	.001	8.819	1	.003	1.003
+dzclass_n			39.681	3	.000
+dzclass_n(1)	-.178	.045	15.424	1	.000	.837
+dzclass_n(2)	-.181	.046	15.269	1	.000	.834
+dzclass_n(3)	.157	.061	6.692	1	.010	1.170
+lp_model	.356	.012	954.483	1	.000	1.427
+lp_phys	.293	.009	1035.107	1	.000	1.340
+
+Covariate Means
+	Mean
+age	62.666
+dzclass_n(1)	.309
+dzclass_n(2)	.152
+dzclass_n(3)	.063
+lp_model	.021
+lp_phys	.154
+
+
+
+a	Based on availability of workspace memory
+
+Correlations
+			time6	PR5_1	PR6_1
+Spearman's rho	time6	Correlation Coefficient	1.000	-.115(***)	-.167(***)
+		Sig. (2-tailed)	.	.000	.000
+		N	3468	3468	3468
+	PR5_1	Correlation Coefficient	-.115(***)	1.000	.304(***)
+		Sig. (2-tailed)	.000	.	.000
+		N	3468	3468	3468
+	PR6_1	Correlation Coefficient	-.167(***)	.304(***)	1.000
+		Sig. (2-tailed)	.000	.000	.
+		N	3468	3468	3468
+***	Correlation is significant at the 0.001 level (2-tailed).
+

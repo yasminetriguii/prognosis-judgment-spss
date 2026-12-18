@@ -43,7 +43,7 @@ box(8.3, 5.3, 3.5, 1.45, "01 Acquire", "UCI API id 880 -> data.csv\nSHA-256 9da7
 box(8.3, 3.35, 3.5, 1.5, "02 Prepare", "outcomes (180 d), logits, divergence\nphysiology fill-ins + missing flags\ncohort n = 7,472 -> analytic.sav", ORANGE)
 box(4.1, 2.85, 3.4, 2.0, "03-08 Analysis stages", "03 EDA, selection check\n04 paired ROC, calibration\n05 Kaplan-Meier, nested Cox, PH tests\n06 logistic, interaction, influence\n07 PCA + hierarchical OLS (HC3)\n08 ICC, Bland-Altman, rank tests", ORANGE)
 box(4.1, 1.0, 3.4, 1.35, "Outputs (per stage)", "OMS tab-text tables  |  .spv viewer\nPDF export  |  figure_data CSV", ORANGE)
-box(8.3, 1.0, 3.5, 1.85, "Transfer back", "clip.py: SPSS tables -> clipboard\n(Horizon remote-to-local sync)\nbinary .spv/.pdf: Horizon file\ndownload", ORANGE)
+box(8.3, 1.0, 3.5, 1.85, "Transfer back", "clip.py: SPSS tables -> clipboard\n(Horizon remote-to-local sync)\n-> committed as results/tables/*.txt\n.spv/.pdf stay in lab profile", ORANGE)
 
 arrow(3.6, 6.03, 4.1, 6.03)
 ax.text(3.85, 6.95 - 0.68, "push /\nsync", fontsize=7.5, color=INK2, ha="center", va="bottom", bbox=dict(fc="white", ec="none", pad=1))

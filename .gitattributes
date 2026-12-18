@@ -1,0 +1,4 @@
+# IBM SPSS Statistics syntax has no GitHub Linguist definition and is otherwise
+# misdetected as Scheme; exclude it from language statistics.
+*.sps linguist-detectable=false
+*.sps text eol=crlf

@@ -1,0 +1,358 @@
+# IBM SPSS Statistics 31 - OMS tab-delimited export of every pivot table in syntax/08_*.sps
+# Clean end-to-end run, 2026-12-17. SPSS "Notes" tables (run metadata) removed.
+
+
+Case Processing Summary
+		N	%
+Cases	Valid	7472	100.0
+	Excluded(a)	0	.0
+	Total	7472	100.0
+a	Listwise deletion based on all variables in the procedure.
+
+Reliability Statistics
+Cronbach's Alpha	N of Items
+.693	2
+
+Item Statistics
+	Mean	Std. Deviation	N
+prg6m	.4996786915	.30436700075	7472
+surv6m	.5246500084	.24882891249	7472
+
+Intraclass Correlation Coefficient
+	Intraclass Correlation(a)	95% Confidence Interval		F Test with True Value 0
+		Lower Bound	Upper Bound	Value	df1	df2	Sig
+Single Measures	.528(b)	.511	.545	3.259	7471	7471	.000
+Average Measures	.691(c)	.676	.706	3.259	7471	7471	.000
+Two-way mixed effects model where people effects are random and measures effects are fixed.
+a	Type A intraclass correlation coefficients using an absolute agreement definition.
+b	The estimator is the same, whether the interaction effect is present or not.
+c	This estimate is computed assuming the interaction effect is absent, because it is not estimable otherwise.
+
+
+Case Processing Summary
+		N	%
+Cases	Valid	7472	100.0
+	Excluded(a)	0	.0
+	Total	7472	100.0
+a	Listwise deletion based on all variables in the procedure.
+
+Reliability Statistics
+Cronbach's Alpha	N of Items
+.693	2
+
+Intraclass Correlation Coefficient
+	Intraclass Correlation(a)	95% Confidence Interval		F Test with True Value 0
+		Lower Bound	Upper Bound	Value	df1	df2	Sig
+Single Measures	.530(b)	.514	.546	3.259	7471	7471	.000
+Average Measures	.693(c)	.679	.707	3.259	7471	7471	.000
+Two-way mixed effects model where people effects are random and measures effects are fixed.
+a	Type C intraclass correlation coefficients using a consistency definition. The between-measure variance is excluded from the denominator variance.
+b	The estimator is the same, whether the interaction effect is present or not.
+c	This estimate is computed assuming the interaction effect is absent, because it is not estimable otherwise.
+
+
+Descriptive Statistics
+	N	Mean
+ba_bias	7472	-.0250
+ba_sd	7472	.2694
+ba_lo	7472	-.5530
+ba_hi	7472	.5031
+ba_bias_se	7472	.0031
+Valid N (listwise)	7472
+
+
+
+Variables Entered/Removed(a)
+Model	Variables Entered	Variables Removed	Method
+1	agree_mean(b)	.	Enter
+a	Dependent Variable: div_prob
+b	All requested variables entered.
+
+Model Summary
+Model	R	R Square	Adjusted R Square	Std. Error of the Estimate
+1	.234(a)	.055	.055	.26192
+a	Predictors: (Constant), agree_mean
+
+ANOVA(a)
+Model		Sum of Squares	df	Mean Square	F	Sig.
+1	Regression	29.815	1	29.815	434.609	.000(b)
+	Residual	512.462	7470	.069
+	Total	542.277	7471
+a	Dependent Variable: div_prob
+b	Predictors: (Constant), agree_mean
+
+Coefficients(a)
+		Unstandardized Coefficients		Standardized Coefficients	t	Sig.	95.0% Confidence Interval for B
+Model		B	Std. Error	Beta			Lower Bound	Upper Bound
+1	(Constant)	-.158	.007		-22.367	.000	-.172	-.144
+	agree_mean	.260	.012	.234	20.847	.000	.235	.284
+a	Dependent Variable: div_prob
+
+a	Based on availability of workspace memory.
+
+Descriptive Statistics
+	N	Mean	Std. Deviation	Minimum	Maximum	Percentiles
+						25th	50th (Median)	75th
+prg6m	7472	.4996786915	.30436700075	.00000000	1.00000000	.2000000000	.5000000000	.7500000000
+surv6m	7472	.5246500084	.24882891249	.00000000	.93994141	.3529663090	.5778808590	.7249755860
+
+Ranks
+		N	Mean Rank	Sum of Ranks
+surv6m - prg6m	Negative Ranks	3505(a)	3562.04	12484959.00
+	Positive Ranks	3926(b)	3853.45	15128637.00
+	Ties	41(c)
+	Total	7472
+a	surv6m < prg6m
+b	surv6m > prg6m
+c	surv6m = prg6m
+
+Test Statistics(a)
+	surv6m - prg6m
+Z	-7.148(b)
+Asymp. Sig. (2-tailed)	.000
+a	Wilcoxon Signed Ranks Test
+b	Based on negative ranks.
+
+a	Based on availability of workspace memory.
+
+Frequencies
+		N
+surv6m - prg6m	Negative Differences(a)	3505
+	Positive Differences(b)	3926
+	Ties(c)	41
+	Total	7472
+a	surv6m < prg6m
+b	surv6m > prg6m
+c	surv6m = prg6m
+
+Test Statistics(a)
+	surv6m - prg6m
+Z	-4.872
+Asymp. Sig. (2-tailed)	.000
+a	Sign Test
+
+a	Based on availability of workspace memory.
+
+Descriptive Statistics
+		N	Mean	Std. Deviation	Minimum	Maximum	Percentiles
+dzclass_n							25th	50th (Median)	75th
+1.00	prg6m	3557	.4885912882	.31302083786	.00000000	1.00000000	.2000000000	.5000000000	.7500000000
+	surv6m	3557	.5012681092	.25025275753	.00000000	.93994141	.3159790040	.5489501950	.7059326170
+2.00	prg6m	2310	.6038256294	.25268667320	.00000000	1.00000000	.5000000000	.6050000000	.8000000000
+	surv6m	2310	.6519468623	.19155477128	.00000000	.93798828	.5699462890	.7004394530	.7849121090
+3.00	prg6m	1138	.4268891714	.28937769973	.00000000	1.00000000	.2000000000	.5000000000	.6000000000
+	surv6m	1138	.4309398726	.22658763127	.00000000	.89489746	.2557220458	.4544677735	.6112060548
+4.00	prg6m	467	.2463445182	.29131777218	.00000000	1.00000000	.0001250000	.1000000000	.5000000000
+	surv6m	467	.3014290604	.22756918709	.00000000	.81188965	.0909881590	.2789916990	.4759521480
+
+Ranks
+dzclass_n			N	Mean Rank	Sum of Ranks
+1.00	surv6m - prg6m	Negative Ranks	1775(a)	1709.28	3033973.00
+		Positive Ranks	1758(b)	1825.28	3208838.00
+		Ties	24(c)
+		Total	3557
+2.00	surv6m - prg6m	Negative Ranks	1013(a)	1045.48	1059068.00
+		Positive Ranks	1295(b)	1239.78	1605518.00
+		Ties	2(c)
+		Total	2310
+3.00	surv6m - prg6m	Negative Ranks	548(a)	568.06	311296.00
+		Positive Ranks	587(b)	567.95	333384.00
+		Ties	3(c)
+		Total	1138
+4.00	surv6m - prg6m	Negative Ranks	169(a)	229.62	38805.00
+		Positive Ranks	286(b)	227.05	64935.00
+		Ties	12(c)
+		Total	467
+a	surv6m < prg6m
+b	surv6m > prg6m
+c	surv6m = prg6m
+
+Test Statistics(a)
+dzclass_n		surv6m - prg6m
+1.00	Z	-1.442(b)
+	Asymp. Sig. (2-tailed)	.149
+2.00	Z	-8.533(b)
+	Asymp. Sig. (2-tailed)	.000
+3.00	Z	-1.000(b)
+	Asymp. Sig. (2-tailed)	.317
+4.00	Z	-4.656(b)
+	Asymp. Sig. (2-tailed)	.000
+a	Wilcoxon Signed Ranks Test
+b	Based on negative ranks.
+
+a	Based on availability of workspace memory.
+
+Descriptive Statistics
+	N	Mean	Std. Deviation	Minimum	Maximum	Percentiles
+						25th	50th (Median)	75th
+div_prob	7472	-.0250	.26941	-.84	.95	-.1949	-.0119	.1461
+dzclass_n	7472	1.8013	.91595	1.00	4.00	1.0000	2.0000	2.0000
+
+Ranks
+	dzclass_n	N	Mean Rank
+div_prob	1.00	3557	3862.12
+	2.00	2310	3552.86
+	3.00	1138	3841.33
+	4.00	467	3432.61
+	Total	7472
+
+Test Statistics(a,b)
+	div_prob
+Kruskal-Wallis H	40.759
+df	3
+Asymp. Sig.	.000
+a	Kruskal Wallis Test
+b	Grouping Variable: dzclass_n
+
+a	Based on availability of workspace memory.
+
+Descriptive Statistics
+	N	Mean	Std. Deviation	Minimum	Maximum	Percentiles
+						25th	50th (Median)	75th
+div_prob	7472	-.0250	.26941	-.84	.95	-.1949	-.0119	.1461
+race_bw	7067	1.1602	.36680	1.00	2.00	1.0000	1.0000	1.0000
+
+Ranks
+	race_bw	N	Mean Rank	Sum of Ranks
+div_prob	1.00	5935	3565.35	21160371.00
+	2.00	1132	3369.62	3814407.00
+	Total	7067
+
+Test Statistics(a)
+	div_prob
+Mann-Whitney U	3173129.000
+Wilcoxon W	3814407.000
+Z	-2.958
+Asymp. Sig. (2-tailed)	.003
+a	Grouping Variable: race_bw
+
+a	Based on availability of workspace memory.
+
+Descriptive Statistics
+	N	Mean	Std. Deviation	Minimum	Maximum	Percentiles
+						25th	50th (Median)	75th
+div_prob	7472	-.0250	.26941	-.84	.95	-.1949	-.0119	.1461
+income_n	7472	4.0938	3.38438	1.00	9.00	1.0000	3.0000	9.0000
+
+Ranks
+	income_n	N	Mean Rank
+div_prob	1.00	2471	2520.30
+	2.00	1257	2621.92
+	3.00	872	2602.25
+	4.00	572	2770.62
+	Total	5172
+
+Test Statistics(a,b)
+	div_prob
+Kruskal-Wallis H	14.358
+df	3
+Asymp. Sig.	.002
+a	Kruskal Wallis Test
+b	Grouping Variable: income_n
+
+a	Based on availability of workspace memory.
+
+Jonckheere-Terpstra Test(a)
+	div_prob
+Number of Levels in income_n	4
+N	5172
+Observed J-T Statistic	4689364.000
+Mean J-T Statistic	4494031.500
+Std. Deviation of J-T Statistic	57843.641
+Std. J-T Statistic	3.377
+Asymp. Sig. (2-tailed)	.001
+a	Grouping Variable: income_n
+
+a	Based on availability of workspace memory.
+
+Descriptive Statistics
+	N	Mean	Std. Deviation	Minimum	Maximum	Percentiles
+						25th	50th (Median)	75th
+div_prob	7472	-.0250	.26941	-.84	.95	-.1949	-.0119	.1461
+dnr_n	7446	.6828	.93343	.00	2.00	.0000	.0000	2.0000
+
+Ranks
+	dnr_n	N	Mean Rank
+div_prob	.00	4799	3972.71
+	1.00	210	3022.88
+	2.00	2437	3293.12
+	Total	7446
+
+Test Statistics(a,b)
+	div_prob
+Kruskal-Wallis H	184.496
+df	2
+Asymp. Sig.	.000
+a	Kruskal Wallis Test
+b	Grouping Variable: dnr_n
+
+
+Hypothesis Test Summary
+	Null Hypothesis	Test	Sig.(a,b)	Decision
+1	The distribution of div_prob is the same across categories of dzclass_n.	Independent-Samples Kruskal-Wallis Test	.000	Reject the null hypothesis.
+a	The significance level is .050.
+b	Asymptotic significance is displayed.
+
+Independent-Samples Kruskal-Wallis Test Summary
+Total N	7472
+Test Statistic	40.759(a)
+Degree Of Freedom	3
+Asymptotic Sig.(2-sided test)	.000
+a	The test statistic is adjusted for ties.
+
+Pairwise Comparisons of dzclass_n
+Sample 1-Sample 2	Test Statistic	Std. Error	Std. Test Statistic	Sig.	Adj. Sig.(a)
+4.00-2.00	120.256	109.446	1.099	.272	1.000
+4.00-3.00	408.727	118.545	3.448	.001	.003
+4.00-1.00	429.509	106.170	4.045	.000	.000
+2.00-3.00	-288.471	78.124	-3.693	.000	.001
+2.00-1.00	309.253	57.642	5.365	.000	.000
+3.00-1.00	20.782	73.465	.283	.777	1.000
+Each row tests the null hypothesis that the Sample 1 and Sample 2 distributions are the same.
+Asymptotic significances (2-sided tests) are displayed. The significance level is .050.
+a	Significance values have been adjusted by the Bonferroni correction for multiple tests.
+
+
+Case Processing Summary
+	Cases
+	Included		Excluded		Total
+	N	Percent	N	Percent	N	Percent
+div_prob  * dzclass_n	7472	100.0%	0	.0%	7472	100.0%
+div_prob  * race_bw	7067	94.6%	405	5.4%	7472	100.0%
+div_prob  * income_n	7472	100.0%	0	.0%	7472	100.0%
+div_prob  * dnr_n	7446	99.7%	26	.3%	7472	100.0%
+
+div_prob  * dzclass_n
+	div_prob
+dzclass_n	Mean	Median	N	Std. Deviation
+1.00	-.0127	.0000	3557	.27864
+2.00	-.0481	-.0324	2310	.24359
+3.00	-.0041	-.0070	1138	.28012
+4.00	-.0551	-.0469	467	.28275
+Total	-.0250	-.0119	7472	.26941
+
+div_prob  * race_bw
+	div_prob
+race_bw	Mean	Median	N	Std. Deviation
+1.00	-.0211	-.0090	5935	.27011
+2.00	-.0477	-.0339	1132	.26397
+Total	-.0253	-.0119	7067	.26929
+
+div_prob  * income_n
+	div_prob
+income_n	Mean	Median	N	Std. Deviation
+1.00	-.0357	-.0150	2471	.26120
+2.00	-.0156	-.0060	1257	.27826
+3.00	-.0193	-.0074	872	.26767
+4.00	.0053	.0230	572	.26447
+9.00	-.0283	-.0210	2300	.27447
+Total	-.0250	-.0119	7472	.26941
+
+div_prob  * dnr_n
+	div_prob
+dnr_n	Mean	Median	N	Std. Deviation
+.00	.0038	.0160	4799	.25920
+1.00	-.1012	-.0985	210	.27069
+2.00	-.0747	-.0670	2437	.28050
+Total	-.0249	-.0119	7446	.26946
+

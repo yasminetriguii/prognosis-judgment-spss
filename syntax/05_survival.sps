@@ -65,7 +65,7 @@ COXREG time6
   /PRINT=CI(95)
   /CRITERIA=PIN(.05) POUT(.10) ITERATE(20).
 
-* Reverse nesting: does the model add to the physician?
+* Reverse nesting: test whether the model adds to the physician.
 COXREG time6
   /STATUS=event6(1)
   /CONTRAST (dzclass_n)=Indicator(1)

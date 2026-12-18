@@ -43,7 +43,7 @@ COMPUTE ba_bias_se = ba_sd / SQRT(ba_n).
 DESCRIPTIVES VARIABLES=ba_bias ba_sd ba_lo ba_hi ba_bias_se /STATISTICS=MEAN.
 GRAPH /SCATTERPLOT(BIVAR)=agree_mean WITH div_prob
   /TITLE='Bland-Altman: physician minus model vs mean of the two'.
-* Proportional bias: does the difference depend on the level of the estimate?
+* Proportional bias: dependence of the difference on the level of the estimate.
 REGRESSION
   /STATISTICS COEFF CI(95) R ANOVA
   /DEPENDENT div_prob
@@ -54,7 +54,7 @@ COMPUTE ba_bin = TRUNC(agree_mean * 20) / 20.
 DATASET DECLARE ba.
 AGGREGATE /OUTFILE=ba /BREAK=ba_bin
   /mean_x=MEAN(agree_mean) /mean_diff=MEAN(div_prob)
-  /p10=PTILE(div_prob, 10) /p90=PTILE(div_prob, 90) /n=N.
+  /sd_diff=SD(div_prob) /median_diff=MEDIAN(div_prob) /n=N.
 DATASET ACTIVATE ba.
 SAVE TRANSLATE OUTFILE='proj/results/figure_data/bland_altman_bins.csv'
   /TYPE=CSV /ENCODING='UTF8' /FIELDNAMES /REPLACE.

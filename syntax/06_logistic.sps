@@ -36,7 +36,7 @@ LOGISTIC REGRESSION VARIABLES died6m
 LOGISTIC REGRESSION VARIABLES died6m
   /METHOD=ENTER age dzclass_n lp_model lp_phys
   /CONTRAST (dzclass_n)=Indicator(1)
-  /SAVE=PRED(pr_main) COOK(cook_main)
+  /SAVE=PRED(pr_main) COOK(cook_main) LEVER(lev_main) ZRESID(zr_main)
   /PRINT=GOODFIT CI(95)
   /CRITERIA=PIN(0.05) POUT(0.10) ITERATE(20) CUT(0.5).
 
@@ -65,11 +65,16 @@ LOGISTIC REGRESSION VARIABLES died6m
   /CRITERIA=PIN(0.05) POUT(0.10) ITERATE(20) CUT(0.5).
 
 * ---------------------------------------------------------- influence.
-AGGREGATE /OUTFILE=* MODE=ADDVARIABLES OVERWRITE=YES /n_fit=N(cook_main).
-COMPUTE infl = (cook_main > 4 / n_fit).
-VARIABLE LABELS infl 'Cook distance above 4/n (main-effects model)'.
+* The 4/n rule for Cook's distance is calibrated for linear regression; the
+* logistic Cook analog is on a different scale (applied here it flagged ~40%
+* of cases). Influential cases are instead defined as a standardized Pearson
+* residual beyond +/-3 or leverage above three times its mean (3p/n, p = 7).
+AGGREGATE /OUTFILE=* MODE=ADDVARIABLES OVERWRITE=YES /n_fit=N(lev_main).
+COMPUTE infl = (ABS(zr_main) > 3 OR lev_main > 3 * 7 / n_fit).
+VARIABLE LABELS infl 'Influential: |std. Pearson residual| > 3 or leverage > 3p/n'.
 FREQUENCIES VARIABLES=infl.
-DESCRIPTIVES VARIABLES=cook_full lev_full zr_full dev_full cook_main
+CROSSTABS /TABLES=infl BY died6m /CELLS=COUNT ROW.
+DESCRIPTIVES VARIABLES=cook_full lev_full zr_full dev_full cook_main lev_main zr_main
   /STATISTICS=MEAN STDDEV MIN MAX.
 GRAPH /SCATTERPLOT(BIVAR)=pr_main WITH cook_main
   /TITLE='Cook distance vs predicted probability (main-effects model)'.

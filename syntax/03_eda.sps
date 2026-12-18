@@ -20,7 +20,7 @@ GET FILE='proj/data/processed/support2_analytic.sav'.
 DATASET NAME support2 WINDOW=FRONT.
 
 * ---------------------------------------------- selection check (all patients).
-* Are patients without a recorded physician estimate systematically different?
+* Are patients without a recorded physician estimate systematically different.
 T-TEST GROUPS=has_prg(0 1)
   /VARIABLES=age num_co sps aps surv6m scoma
   /CRITERIA=CI(.95).

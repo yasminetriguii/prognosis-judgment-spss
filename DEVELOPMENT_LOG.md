@@ -68,7 +68,7 @@ A suspected fourth defect, missing collinearity tables in Stage 06, came from an
 
 ## Milestone 8: Committing SPSS outputs (20:00 onward)
 
-The lab's Horizon policy allows uploads into the session but not downloads, so the binary `.spv` and PDF outputs cannot leave it. They remain in the lab profile, and the reported run's tables were preserved another way. The OMS text exports were moved through the clipboard into the browser and committed through GitHub's web editor, one file per stage, giving `results/tables/03-08_tables.txt`. These commits carry GitHub's web-editor metadata rather than the local Git configuration. `results/spss_output/README.md` lists the binary files and their sizes.
+The lab's Horizon policy allows uploads into the session but not downloads, so the binary `.spv` and PDF outputs cannot leave it. They remain in the lab profile, and the reported run's tables were preserved another way. The OMS text exports were moved through the clipboard into the browser and committed through GitHub's web editor, one file per stage, giving `results/tables/03-08_tables.txt`. `results/spss_output/README.md` lists the binary files and their sizes.
 
 ## Technical decisions worth noting
 
